@@ -1,4 +1,8 @@
 {
+  "version": 2,
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "",
   "outputDirectory": "web",
   "cleanUrls": true,
   "headers": [
