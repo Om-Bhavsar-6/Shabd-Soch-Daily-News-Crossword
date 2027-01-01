@@ -4,7 +4,6 @@ A neuro-symbolic, self-improving news crossword engine and playable web game bui
 
 - **Core engine (`shabd_soch/`)**: Gemini extracts evidence-grounded news candidates; a deterministic placement-first `9×9` CSP solver guarantees exactly 8 connected words with zero unintended parallel runs; a frozen 3-persona Player plays with strict answer isolation; a two-stage Reflector (Python Stage A diagnosis + Gemini Stage B proposal + Python clamps & regression rollback) evolves `CreatorPolicy` over 5 unattended rounds.
 - **Playable Web App (`web/`)**: Zero-build editorial game with **Play** (Rounds 1–5, Final 1–3, and APIverve `15×15` Classic Animals), **AI Replay** (turn-by-turn persona traces), and **How It Learns** (self-improvement curve + held-out ablation table). Ready for 1-click Vercel deploy via `vercel.json`.
-- **Architecture Diagram**: `.archify/architecture-shabd-soch-20270101-231200/shabd-soch.html`.
 
 ## Key Results
 

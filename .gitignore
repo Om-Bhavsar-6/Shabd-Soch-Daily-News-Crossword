@@ -18,3 +18,6 @@ Thumbs.db
 # Runtime caches (keep data/experiment_manifest.json tracked)
 outputs/ablation/*.tmp
 outputs/**/*.tmp
+
+# Local personal diagrams
+.archify/
