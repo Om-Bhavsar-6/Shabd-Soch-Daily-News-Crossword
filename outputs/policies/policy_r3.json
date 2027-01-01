@@ -1,0 +1,42 @@
+{
+  "version": 3,
+  "parent_version": 2,
+  "topic_targets": {
+    "sports": 2,
+    "entertainment": 2,
+    "current_affairs": 2,
+    "other": 2
+  },
+  "difficulty_by_topic": {
+    "sports": 0.35,
+    "entertainment": 0.25,
+    "current_affairs": 0.45,
+    "other": 0.35
+  },
+  "clue_style_weights": {
+    "headline_hook": 0.3,
+    "definition": 0.4,
+    "deep_detail": 0.05,
+    "paraphrase_indirect": 0.15,
+    "wordplay_light": 0.1
+  },
+  "answer_in_headline_policy": "avoid",
+  "grid_prefs": {
+    "min_intersections": 8,
+    "prefer_accessible_hubs": true,
+    "min_word_len": 3,
+    "max_word_len": 8,
+    "w_connectivity": 1.0,
+    "w_accessibility": 0.5,
+    "w_topic_balance": 2.0,
+    "w_difficulty_penalty": 0.5
+  },
+  "learned_guidelines": [
+    "Prioritise clearer definitions and headline hooks over obscure deep detail or paraphrase clues to improve baseline solve rates.",
+    "Ensure entertainment and sports target words use more accessible entry points to prevent zero-solve bottlenecks.",
+    "Avoid answer_in_headline traps that lead to complete failure across all personas.",
+    "Increase grid intersection minimums to provide more crossing letter assists for difficult clues.",
+    "Eliminate deep detail clue styles for low-difficulty targets to prevent zero-solve universal bottlenecks like word 6A."
+  ],
+  "notes": "Sports fan (6) and entertainment fan (5) reached the target band, while current affairs fan slightly exceeded it at 7 words solved. Word 6A failed universally due to an obscure deep detail clue style. Raising current affairs difficulty slightly and shifting weight away from deep_detail toward headli"
+}

@@ -1,0 +1,230 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-24",
+  "grid": [
+    "#########",
+    "#####W###",
+    "###PLANT#",
+    "###R#V###",
+    "##SIRENS#",
+    "###N###I#",
+    "###CINEMA",
+    "LANE###O#",
+    "#####MINT"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "WAVE",
+      "clue": "Metaphorical surge when inspiration struck",
+      "topic": "entertainment",
+      "source": {
+        "title": "Olivia Byard obituary",
+        "url": "https://www.theguardian.com/books/2026/dec/24/olivia-byard-obituary",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "PLANT",
+      "clue": "Gargantuan greenery requiring its own zip code",
+      "topic": "other",
+      "source": {
+        "title": "The expert rules of regifting and how to do it tastefully: ‘Tread carefully’",
+        "url": "https://www.theguardian.com/thefilter-us/2026/dec/24/how-to-regift",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "PRINCE",
+      "clue": "Royal observer unimpressed by a broken-up squad",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League: 10 things to look out for this weekend",
+        "url": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "SIRENS",
+      "clue": "Audible warning devices activated on the police vehicle",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pedestrian, 18, dies after being hit by marked police car in south London",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "SIMON",
+      "clue": "Bowler who took ten wickets on a turning pitch",
+      "topic": "sports",
+      "source": {
+        "title": "Fearless Tribe’s debut reminded me of Alastair Cook and he must keep England place if fit | Mark Ramprakash",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-england-south-africa-cricket-second-test-alastair-cook",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "CINEMA",
+      "clue": "Art form and industry spanning European screens",
+      "topic": "entertainment",
+      "source": {
+        "title": "Márta Mészáros obituary",
+        "url": "https://www.theguardian.com/film/2026/dec/24/marta-meszaros-obituary",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "LANE",
+      "clue": "South London road where the tragic collision occurred",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pedestrian, 18, dies after being hit by marked police car in south London",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "answer": "MINT",
+      "clue": "Wafer-thin after-dinner treat",
+      "topic": "other",
+      "source": {
+        "title": "Overstuffed? How to reduce that bloated feeling when you’re too full at Christmas",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/overstuffed-how-to-reduce-that-bloating-feeling-when-youre-too-full-at-christmas",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "word_metadata": {
+    "1D": {
+      "word_id": "1D",
+      "topic": "entertainment",
+      "answer_length": 4,
+      "difficulty": 0.2,
+      "clue_style": "wordplay_light",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "Poetry came to her relatively late, in her 40s, but when it did, it broke like a wave.",
+      "answer_evidence": "wave",
+      "clue_evidence": "broke like a wave"
+    },
+    "2A": {
+      "word_id": "2A",
+      "topic": "other",
+      "answer_length": 5,
+      "difficulty": 0.3,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "Perhaps you are banning plastic kitchen gadgets in your home this year or you don’t have room for a gargantuan plant that requires its own zip code.",
+      "answer_evidence": "plant",
+      "clue_evidence": "gargantuan plant"
+    },
+    "2D": {
+      "word_id": "2D",
+      "topic": "sports",
+      "answer_length": 6,
+      "difficulty": 0.3,
+      "clue_style": "paraphrase_indirect",
+      "answer_in_headline": false,
+      "crossings_count": 4,
+      "evidence_sentence": "If Prince William is unimpressed that last season’s Europa League-winning team was broken up, he is surely delighted by their replacements.",
+      "answer_evidence": "Prince",
+      "clue_evidence": "Prince William"
+    },
+    "3A": {
+      "word_id": "3A",
+      "topic": "current_affairs",
+      "answer_length": 6,
+      "difficulty": 0.4,
+      "clue_style": "paraphrase_indirect",
+      "answer_in_headline": false,
+      "crossings_count": 3,
+      "evidence_sentence": "The Independent Office for Police Conduct (IOPC) said the marked police vehicle “had its lights and sirens activated at the time of the collision”.",
+      "answer_evidence": "sirens",
+      "clue_evidence": "lights and sirens activated"
+    },
+    "4D": {
+      "word_id": "4D",
+      "topic": "sports",
+      "answer_length": 5,
+      "difficulty": 0.3,
+      "clue_style": "wordplay_light",
+      "answer_in_headline": false,
+      "crossings_count": 3,
+      "evidence_sentence": "They will be aware that when South Africa played Australia in Cape Town in October, Simon Harmer took 10 wickets on a turning pitch.",
+      "answer_evidence": "Simon",
+      "clue_evidence": "Simon Harmer"
+    },
+    "5A": {
+      "word_id": "5A",
+      "topic": "entertainment",
+      "answer_length": 6,
+      "difficulty": 0.2,
+      "clue_style": "paraphrase_indirect",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "Although female film directors have existed since the dawn of cinema, there is still debate about how the “female gaze” differs (if at all) from the male one.",
+      "answer_evidence": "cinema",
+      "clue_evidence": "dawn of cinema"
+    },
+    "6A": {
+      "word_id": "6A",
+      "topic": "current_affairs",
+      "answer_length": 4,
+      "difficulty": 0.4,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 1,
+      "evidence_sentence": "The Metropolitan police said that at around 6pm on 23 December, two marked police vehicles were responding to an emergency call when one of the vehicles was involved in a collision with a pedestrian on Hayes Lane in Bromley.",
+      "answer_evidence": "Lane",
+      "clue_evidence": "Hayes Lane in Bromley"
+    },
+    "7A": {
+      "word_id": "7A",
+      "topic": "other",
+      "answer_length": 4,
+      "difficulty": 0.3,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 1,
+      "evidence_sentence": "Being tempted by a wafer-thin after-dinner mint may not make you explode à la Monty Python, but that tantalising slab of warm spiced pudding with brandy custard can feel awfully uncomfortable in the stomach after a multi-course indulgence.",
+      "answer_evidence": "after-dinner mint",
+      "clue_evidence": "wafer-thin after-dinner mint"
+    }
+  },
+  "layout_score": 15.3,
+  "fallback_stage": "expanded_pool",
+  "policy_version": 4
+}

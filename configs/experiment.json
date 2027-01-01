@@ -1,0 +1,20 @@
+{
+  "target_min_solved": 5,
+  "target_max_solved": 6,
+  "tie_break_lambda": 0.05,
+  "guardian_page_size": 30,
+  "news_digest_limit": 24,
+  "body_char_limit": 1200,
+  "grid_time_budget_seconds": 6.0,
+  "grid_max_restarts": 80,
+  "max_difficulty_step": 0.2,
+  "max_topic_step": 1,
+  "max_guidelines": 6,
+  "max_new_guidelines_per_round": 2,
+  "player_temperature": 0.0,
+  "player_max_output_tokens": 1024,
+  "creator_temperature": 0.3,
+  "creator_max_output_tokens": 16384,
+  "reflector_temperature": 0.1,
+  "reflector_max_output_tokens": 8192
+}

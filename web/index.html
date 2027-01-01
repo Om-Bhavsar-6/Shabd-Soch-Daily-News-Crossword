@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shabd-Soch — Daily News Crossword</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Playfair+Display:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">श</span>
+        <div>
+          <h1 class="brand-title">Shabd-Soch</h1>
+          <p class="brand-sub">शब्द-सोच · Daily News Crossword</p>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" role="tablist" aria-label="Main navigation">
+        <button class="nav-tab active" data-tab="play" role="tab" aria-selected="true">Play</button>
+        <button class="nav-tab" data-tab="replay" role="tab" aria-selected="false">AI Replay</button>
+        <button class="nav-tab" data-tab="learn" role="tab" aria-selected="false">How It Learns</button>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-btn" title="Toggle light/dark theme" aria-label="Toggle theme">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Puzzle Picker Bar (shared by Play & AI Replay) -->
+    <section id="pickerBar" class="picker-bar">
+      <div class="picker-scroll" id="puzzleChips" aria-label="Select puzzle"></div>
+      <div class="status-pills">
+        <span id="puzzleBadge" class="pill pill-neutral">—</span>
+        <span id="timerPill" class="pill pill-mono">00:00</span>
+        <span id="solvedPill" class="pill pill-emerald">0 / 8</span>
+      </div>
+    </section>
+
+    <!-- TAB 1: PLAY -->
+    <section id="tab-play" class="tab-panel active">
+      <div class="play-layout">
+        <div class="board-column">
+          <div class="active-clue-banner" id="activeClueBanner">
+            <span class="clue-badge" id="activeClueNum">—</span>
+            <span class="clue-text" id="activeClueText">Select a cell or clue to begin playing.</span>
+          </div>
+
+          <div class="grid-frame">
+            <div id="playGrid" class="crossword-grid" role="grid" aria-label="Crossword grid"></div>
+          </div>
+
+          <div class="toolbar">
+            <button id="btnCheckWord" class="btn btn-secondary">Check Word</button>
+            <button id="btnRevealLetter" class="btn btn-secondary">Reveal Letter</button>
+            <button id="btnCheckAll" class="btn btn-primary">Check Puzzle</button>
+            <button id="btnReset" class="btn btn-ghost">Reset</button>
+          </div>
+
+          <div id="sourceCard" class="source-card hidden">
+            <div class="source-top">
+              <span class="source-topic" id="sourceTopic">Topic</span>
+              <span class="source-date" id="sourceDate">Date</span>
+            </div>
+            <p class="source-title" id="sourceTitle"></p>
+            <a id="sourceLink" class="source-link" href="#" target="_blank" rel="noopener noreferrer">
+              Read source article →
+            </a>
+          </div>
+        </div>
+
+        <aside class="clues-column">
+          <div class="clue-group">
+            <h2 class="clue-heading">Across</h2>
+            <ul id="acrossList" class="clue-list"></ul>
+          </div>
+          <div class="clue-group">
+            <h2 class="clue-heading">Down</h2>
+            <ul id="downList" class="clue-list"></ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- TAB 2: AI REPLAY -->
+    <section id="tab-replay" class="tab-panel">
+      <div id="replayUnavailable" class="empty-card hidden">
+        <h3>No AI persona traces for this puzzle</h3>
+        <p>Classic APIverve puzzles are for human practice. Select any Daily News round or final puzzle above to watch
+          how the 3 frozen personas played it.</p>
+      </div>
+
+      <div id="replayContent" class="play-layout">
+        <div class="board-column">
+          <div class="persona-switcher" id="personaSwitcher"></div>
+
+          <div class="replay-stats">
+            <div class="mini-stat">
+              <span class="mini-label">Solved</span>
+              <span id="replaySolved" class="mini-value">0 / 8</span>
+            </div>
+            <div class="mini-stat">
+              <span class="mini-label">Miss Streak</span>
+              <span id="replayStreak" class="mini-value">0 / 3</span>
+            </div>
+            <div class="mini-stat">
+              <span class="mini-label">Status</span>
+              <span id="replayStatus" class="mini-value mini-status">Ready</span>
+            </div>
+          </div>
+
+          <div class="grid-frame">
+            <div id="replayGrid" class="crossword-grid" aria-label="AI replay grid"></div>
+          </div>
+
+          <div class="toolbar">
+            <button id="btnReplayPlay" class="btn btn-primary">▶ Play</button>
+            <button id="btnReplayStep" class="btn btn-secondary">Step →</button>
+            <button id="btnReplayReset" class="btn btn-ghost">Reset</button>
+          </div>
+        </div>
+
+        <aside class="clues-column">
+          <div class="clue-group">
+            <h2 class="clue-heading">Turn-by-Turn Attempts</h2>
+            <ul id="replayLog" class="attempt-list"></ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- TAB 3: HOW IT LEARNS -->
+    <section id="tab-learn" class="tab-panel">
+      <div class="kpi-row" id="learnKpis"></div>
+
+      <div class="panel-card">
+        <div class="panel-head">
+          <div>
+            <h2>Self-Improvement Curve (Rounds 1–5)</h2>
+            <p class="muted">Target band: every persona solves <strong>5 or 6</strong> out of 8 words (shaded emerald).
+            </p>
+          </div>
+          <div class="legend">
+            <span class="legend-item"><i class="dot dot-sports"></i>Sports</span>
+            <span class="legend-item"><i class="dot dot-ent"></i>Entertainment</span>
+            <span class="legend-item"><i class="dot dot-ca"></i>Current Affairs</span>
+          </div>
+        </div>
+        <div id="learningChart" class="chart-wrap"></div>
+      </div>
+
+      <div id="ablationCard" class="panel-card hidden">
+        <h2>Held-Out Ablation: Baseline (v0) vs Final (v5)</h2>
+        <p class="muted">Evaluated on identical cached unseen dates with the exact same frozen Player.</p>
+        <div id="ablationTableWrap"></div>
+      </div>
+
+      <div class="panel-card">
+        <h2>Round-by-Round Policy Evolution</h2>
+        <div id="roundTimeline" class="timeline"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Completion Modal -->
+  <div id="winModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="winTitle">
+    <div class="modal-card">
+      <div class="modal-eyebrow">Puzzle Solved</div>
+      <h2 id="winTitle" class="modal-title">Brilliant!</h2>
+      <p id="winSub" class="modal-sub">You completed the crossword.</p>
+      <div id="winBenchmarks" class="benchmark-grid"></div>
+      <div class="modal-actions">
+        <button id="btnModalReplay" class="btn btn-secondary">Watch AI Replay</button>
+        <button id="btnModalClose" class="btn btn-primary">Keep Exploring</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <span>Shabd-Soch · Neuro-symbolic news crossword engine</span>
+    <span class="muted">Built for dubdub by Om with ❤️</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>

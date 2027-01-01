@@ -1,0 +1,230 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "######W#P",
+    "###RABADA",
+    "##H###L#O",
+    "#CAMPBELL",
+    "##S###S#E",
+    "##F##B##T",
+    "#HOLMES#T",
+    "##R##L##A",
+    "##DUBLIN#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "WALES",
+      "clue": "Country where the Moran family considered moving to a farmhouse",
+      "topic": "entertainment",
+      "source": {
+        "title": "How to Be Hopeful by Caitlin Moran audiobook review – advice for a sunnier outlook",
+        "url": "https://www.theguardian.com/books/2026/dec/31/how-to-be-hopeful-by-caitlin-moran-audiobook-review-advice-for-a-sunnier-outlook",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "PAOLETTA",
+      "clue": "Pro-Trump panel chair who scheduled a New Year's Eve session",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Panel approves Trump’s Washington DC park renovation despite widespread local opposition",
+        "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-golf-course-washington-dc-park-hearing",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "RABADA",
+      "clue": "Proteas seam bowler who took seven wickets in Centurion",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa learn lessons and leave England looking for answers before decider | Daniel Gallan",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/south-africa-learn-lessons-and-leave-england-looking-for-answers-before-decider",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "HASFORD",
+      "clue": "Writer whose letters reveal a feud over a war film adaptation",
+      "topic": "entertainment",
+      "source": {
+        "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
+        "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "CAMPBELL",
+      "clue": "Centre-back who famously swapped Tottenham for Arsenal",
+      "topic": "sports",
+      "source": {
+        "title": "Five great Premier League free transfers, from Gullit to Okocha",
+        "url": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "BELL",
+      "clue": "Britain's youngest female killer who passed away at 69",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Mary Bell, Britain’s youngest female killer, dies aged 69",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "HOLMES",
+      "clue": "Sheffield University history professor who studied antisemitism",
+      "topic": "other",
+      "source": {
+        "title": "Colin Holmes obituary",
+        "url": "https://www.theguardian.com/news/2026/dec/31/colin-holmes-obituary",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "DUBLIN",
+      "clue": "Irish city hosting Jonathan Anderson's Dior show",
+      "topic": "other",
+      "source": {
+        "title": "Soft-power dressing and the jacket that tanked the stock market: 2026 in best looks",
+        "url": "https://www.theguardian.com/fashion/2026/dec/30/soft-power-dressing-and-the-jacket-that-tanked-the-stock-market-2026-in-best-looks",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "word_metadata": {
+    "1D": {
+      "word_id": "1D",
+      "topic": "entertainment",
+      "answer_length": 5,
+      "difficulty": 0.5,
+      "clue_style": "deep_detail",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "In her late 40s, in a slough of despair about the state of the world, the writer and journalist Caitlin Moran made a decision: she and her family would move to a pretty farmhouse in Wales where, in the surrounding five acres, they could grow food, keep goats and chickens and perhaps even dig out a lake for cold swimming on Christmas morning.",
+      "answer_evidence": "Wales",
+      "clue_evidence": "farmhouse in Wales"
+    },
+    "2D": {
+      "word_id": "2D",
+      "topic": "current_affairs",
+      "answer_length": 8,
+      "difficulty": 0.5,
+      "clue_style": "headline_hook",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "The commission meeting began with an hourlong sparring session over procedure between the pro-Trump panel chair, Mark Paoletta, and the District of Columbia representatives on the commission.",
+      "answer_evidence": "Paoletta",
+      "clue_evidence": "Mark Paoletta"
+    },
+    "3A": {
+      "word_id": "3A",
+      "topic": "sports",
+      "answer_length": 6,
+      "difficulty": 0.5,
+      "clue_style": "headline_hook",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "In Centurion, Rabada took seven wickets.",
+      "answer_evidence": "Rabada",
+      "clue_evidence": "Rabada took seven wickets"
+    },
+    "4D": {
+      "word_id": "4D",
+      "topic": "entertainment",
+      "answer_length": 7,
+      "difficulty": 0.5,
+      "clue_style": "paraphrase_indirect",
+      "answer_in_headline": false,
+      "crossings_count": 3,
+      "evidence_sentence": "Now the extent of their falling-out is revealed in previously unpublished letters and private notes.",
+      "answer_evidence": "Hasford",
+      "clue_evidence": "Gustav Hasford"
+    },
+    "5A": {
+      "word_id": "5A",
+      "topic": "sports",
+      "answer_length": 8,
+      "difficulty": 0.5,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 3,
+      "evidence_sentence": "Sol Campbell (Arsenal, 2001) The most jaw-dropping signing in English football history?",
+      "answer_evidence": "Campbell",
+      "clue_evidence": "Sol Campbell"
+    },
+    "6D": {
+      "word_id": "6D",
+      "topic": "current_affairs",
+      "answer_length": 4,
+      "difficulty": 0.5,
+      "clue_style": "headline_hook",
+      "answer_in_headline": true,
+      "crossings_count": 2,
+      "evidence_sentence": "Mary Bell, who was convicted of killing two small children in the 1960s, has died aged 69.",
+      "answer_evidence": "Bell",
+      "clue_evidence": "Mary Bell"
+    },
+    "7A": {
+      "word_id": "7A",
+      "topic": "other",
+      "answer_length": 6,
+      "difficulty": 0.5,
+      "clue_style": "deep_detail",
+      "answer_in_headline": true,
+      "crossings_count": 2,
+      "evidence_sentence": "My friend and mentor Colin Holmes, who has died aged 88, was a history professor at Sheffield University with a special focus on the study of antisemitism and immigration in Britain.",
+      "answer_evidence": "Holmes",
+      "clue_evidence": "Colin Holmes"
+    },
+    "8A": {
+      "word_id": "8A",
+      "topic": "other",
+      "answer_length": 6,
+      "difficulty": 0.5,
+      "clue_style": "paraphrase_indirect",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "One of my favourite moments was Jonathan Anderson’s Dior show in Dublin.",
+      "answer_evidence": "Dublin",
+      "clue_evidence": "Dior show in Dublin"
+    }
+  },
+  "layout_score": 9.9,
+  "fallback_stage": "preferred",
+  "policy_version": 0
+}

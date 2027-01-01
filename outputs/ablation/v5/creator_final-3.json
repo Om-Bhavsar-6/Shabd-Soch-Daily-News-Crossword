@@ -1,0 +1,230 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "######W##",
+    "#####ZARA",
+    "G#C#H#L#M",
+    "A#H#O#E#A",
+    "BEATLES#Z",
+    "R#N#M###O",
+    "I#EVERTON",
+    "E#L#S####",
+    "L########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "WALES",
+      "clue": "Country where Caitlin Moran considered moving to a farmhouse",
+      "topic": "entertainment",
+      "source": {
+        "title": "How to Be Hopeful by Caitlin Moran audiobook review – advice for a sunnier outlook",
+        "url": "https://www.theguardian.com/books/2026/dec/31/how-to-be-hopeful-by-caitlin-moran-audiobook-review-advice-for-a-sunnier-outlook",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 6,
+      "answer": "ZARA",
+      "clue": "High-street brand chosen by Bad Bunny for his Super Bowl performance",
+      "topic": "other",
+      "source": {
+        "title": "Soft-power dressing and the jacket that tanked the stock market: 2026 in best looks",
+        "url": "https://www.theguardian.com/fashion/2026/dec/30/soft-power-dressing-and-the-jacket-that-tanked-the-stock-market-2026-in-best-looks",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "AMAZON",
+      "clue": "Tech giant that bought Goodreads in 2013",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Big corporations suck the joy out of reading’: why book lovers are leaving Goodreads",
+        "url": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "GABRIEL",
+      "clue": "Young forward who moved from Manchester United to Real Madrid",
+      "topic": "sports",
+      "source": {
+        "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
+        "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "CHANEL",
+      "clue": "Luxury fashion house inspiring mania thanks to Matthieu Blazy",
+      "topic": "other",
+      "source": {
+        "title": "Soft-power dressing and the jacket that tanked the stock market: 2026 in best looks",
+        "url": "https://www.theguardian.com/fashion/2026/dec/30/soft-power-dressing-and-the-jacket-that-tanked-the-stock-market-2026-in-best-looks",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "HOLMES",
+      "clue": "History professor and scholar of immigration who passed away at 88",
+      "topic": "other",
+      "source": {
+        "title": "Colin Holmes obituary",
+        "url": "https://www.theguardian.com/news/2026/dec/31/colin-holmes-obituary",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "BEATLES",
+      "clue": "Famous group that famously recorded and rejected Mitch Murray's song",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mitch Murray obituary",
+        "url": "https://www.theguardian.com/music/2026/dec/31/mitch-murray-obituary",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "EVERTON",
+      "clue": "Carabao Cup quarter-final opponent for Fleetwood",
+      "topic": "sports",
+      "source": {
+        "title": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
+        "url": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "word_metadata": {
+    "1D": {
+      "word_id": "1D",
+      "topic": "entertainment",
+      "answer_length": 5,
+      "difficulty": 0.2,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "In her late 40s, in a slough of despair about the state of the world, the writer and journalist Caitlin Moran made a decision: she and her family would move to a pretty farmhouse in Wales where, in the surrounding five acres, they could grow food, keep goats and chickens and perhaps even dig out a lake for cold swimming on Christmas morning.",
+      "answer_evidence": "Wales",
+      "clue_evidence": "move to a pretty farmhouse in Wales"
+    },
+    "2A": {
+      "word_id": "2A",
+      "topic": "other",
+      "answer_length": 4,
+      "difficulty": 0.3,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "Several standout high-street moments spring to mind, including Bad Bunny choosing to wear Zara for his powerful Super Bowl performance.",
+      "answer_evidence": "Zara",
+      "clue_evidence": "Bad Bunny choosing to wear Zara for his Super Bowl performance"
+    },
+    "3D": {
+      "word_id": "3D",
+      "topic": "entertainment",
+      "answer_length": 6,
+      "difficulty": 0.2,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "The site’s ownership is one factor: it was sold by its California founders to Amazon in 2013.",
+      "answer_evidence": "Amazon",
+      "clue_evidence": "sold by its California founders to Amazon in 2013"
+    },
+    "4D": {
+      "word_id": "4D",
+      "topic": "sports",
+      "answer_length": 7,
+      "difficulty": 0.3,
+      "clue_style": "definition",
+      "answer_in_headline": true,
+      "crossings_count": 1,
+      "evidence_sentence": "Manchester United have agreed a compensation fee for JJ Gabriel with Real Madrid believed to be more than the Fifa-regulation £300,000, after the 16-year-old walked out on the club in September.",
+      "answer_evidence": "JJ Gabriel",
+      "clue_evidence": "JJ Gabriel seals Real Madrid move"
+    },
+    "5D": {
+      "word_id": "5D",
+      "topic": "other",
+      "answer_length": 6,
+      "difficulty": 0.3,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "There was also Chanel-mania thanks to Matthieu Blazy, tiemaxxing courtesy of Harry Styles and a surge in searches for tulle among people looking to recreate Rosalía’s balletcore-inspired wardrobe.",
+      "answer_evidence": "Chanel",
+      "clue_evidence": "Chanel-mania thanks to Matthieu Blazy"
+    },
+    "6D": {
+      "word_id": "6D",
+      "topic": "other",
+      "answer_length": 6,
+      "difficulty": 0.3,
+      "clue_style": "definition",
+      "answer_in_headline": true,
+      "crossings_count": 2,
+      "evidence_sentence": "My friend and mentor Colin Holmes, who has died aged 88, was a history professor at Sheffield University with a special focus on the study of antisemitism and immigration in Britain.",
+      "answer_evidence": "Colin Holmes",
+      "clue_evidence": "Colin Holmes, who has died aged 88"
+    },
+    "7A": {
+      "word_id": "7A",
+      "topic": "entertainment",
+      "answer_length": 7,
+      "difficulty": 0.2,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 4,
+      "evidence_sentence": "Through a twist of fate, the songwriter Mitch Murray, who has died aged 86, became famous partly because the Beatles rejected one of his compositions.",
+      "answer_evidence": "Beatles",
+      "clue_evidence": "Beatles rejected one of his compositions"
+    },
+    "8A": {
+      "word_id": "8A",
+      "topic": "sports",
+      "answer_length": 7,
+      "difficulty": 0.3,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 3,
+      "evidence_sentence": "The midfielder has not featured for Fleetwood since their 1-0 League Two victory at Northampton on 1 December, and missed the team’s Carabao Cup quarter-final defeat by Everton two weeks ago.",
+      "answer_evidence": "Everton",
+      "clue_evidence": "Carabao Cup quarter-final defeat by Everton"
+    }
+  },
+  "layout_score": 7.7,
+  "fallback_stage": "relaxed_topics",
+  "policy_version": 5
+}

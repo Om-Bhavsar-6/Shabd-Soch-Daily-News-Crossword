@@ -1,0 +1,230 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "##STUDY##",
+    "#####I#D#",
+    "##SCANDAL",
+    "#T###N#R#",
+    "#E#S#E#T#",
+    "#ACTOR###",
+    "#M#A#####",
+    "###G#####",
+    "#OCEAN###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "STUDY",
+      "clue": "Comprehensive research project on IVF success rates",
+      "topic": "other",
+      "source": {
+        "title": "UK study finds Black and Asian women much less likely to have successful IVF",
+        "url": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "DINNER",
+      "clue": "Evening gathering at Mar-a-Lago featuring presidential remarks",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
+        "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "DART",
+      "clue": "Sport involving throwing sharp missiles at a board",
+      "topic": "sports",
+      "source": {
+        "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "SCANDAL",
+      "clue": "Outrageous label given by MPs to private ambulance use",
+      "topic": "other",
+      "source": {
+        "title": "NHS using private ambulance firms to respond to millions of 999 calls",
+        "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "TEAM",
+      "clue": "Local football squad started by youngsters",
+      "topic": "entertainment",
+      "source": {
+        "title": "Barrie Dean obituary",
+        "url": "https://www.theguardian.com/artanddesign/2026/dec/30/barrie-dean-obituary",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "STAGE",
+      "clue": "Platform every darts player wants to compete on",
+      "topic": "sports",
+      "source": {
+        "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "ACTOR",
+      "clue": "Profession Virginie dreamed of pursuing from youth",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+        "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "OCEAN",
+      "clue": "Massive body of water driving global heat releases",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+        "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "word_metadata": {
+    "1A": {
+      "word_id": "1A",
+      "topic": "other",
+      "answer_length": 5,
+      "difficulty": 0.3,
+      "clue_style": "headline_hook",
+      "answer_in_headline": true,
+      "crossings_count": 1,
+      "evidence_sentence": "Black and Asian women are significantly less likely to have successful IVF treatment resulting in a baby, according to the most comprehensive study of its kind.",
+      "answer_evidence": "study",
+      "clue_evidence": "comprehensive study"
+    },
+    "2D": {
+      "word_id": "2D",
+      "topic": "current_affairs",
+      "answer_length": 6,
+      "difficulty": 0.35,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 3,
+      "evidence_sentence": "Speaking at a Mar-a-Lago dinner on Tuesday, the US president claimed that Cuba’s weapons stockpile was “very powerful”...",
+      "answer_evidence": "dinner",
+      "clue_evidence": "Mar-a-Lago dinner"
+    },
+    "3D": {
+      "word_id": "3D",
+      "topic": "sports",
+      "answer_length": 4,
+      "difficulty": 0.3,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 1,
+      "evidence_sentence": "A third world title for Anderson would create darting history, allowing him to overtake Phil Taylor, who was 52 years and five months old when he won his last world title in 2013.",
+      "answer_evidence": "darting",
+      "clue_evidence": "darting history"
+    },
+    "4A": {
+      "word_id": "4A",
+      "topic": "other",
+      "answer_length": 7,
+      "difficulty": 0.3,
+      "clue_style": "headline_hook",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "MPs, unions and campaigners warned that the “scandal” of widespread use of for-profit providers showed that the NHS had been left “dangerously dependent” on them.",
+      "answer_evidence": "scandal",
+      "clue_evidence": "the scandal"
+    },
+    "5D": {
+      "word_id": "5D",
+      "topic": "entertainment",
+      "answer_length": 4,
+      "difficulty": 0.2,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 1,
+      "evidence_sentence": "He was 13 when he asked his family’s neighbour, Chris Davies, to manage a football team made up of friends – he showed up on Chris’s doorstep in Grasmere Avenue with all the players.",
+      "answer_evidence": "team",
+      "clue_evidence": "football team"
+    },
+    "6D": {
+      "word_id": "6D",
+      "topic": "sports",
+      "answer_length": 5,
+      "difficulty": 0.3,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "“It’s the tournament of the year, every darts player wants to be on this stage, and I’m still going,” Anderson told Sky Sports.",
+      "answer_evidence": "stage",
+      "clue_evidence": "on this stage"
+    },
+    "7A": {
+      "word_id": "7A",
+      "topic": "entertainment",
+      "answer_length": 5,
+      "difficulty": 0.2,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 3,
+      "evidence_sentence": "Growing up in Brussels, she dreamed of being an actor, but at drama school self-doubt crept in.",
+      "answer_evidence": "actor",
+      "clue_evidence": "being an actor"
+    },
+    "8A": {
+      "word_id": "8A",
+      "topic": "current_affairs",
+      "answer_length": 5,
+      "difficulty": 0.35,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 1,
+      "evidence_sentence": "The periodic discharge of heat from the world’s biggest ocean is adding to human-driven global heating and inflicting a rising toll on many countries.",
+      "answer_evidence": "ocean",
+      "clue_evidence": "biggest ocean"
+    }
+  },
+  "layout_score": 10.0,
+  "fallback_stage": "expanded_pool",
+  "policy_version": 5
+}

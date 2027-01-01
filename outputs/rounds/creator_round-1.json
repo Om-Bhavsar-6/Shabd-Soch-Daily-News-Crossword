@@ -1,0 +1,230 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-20",
+  "grid": [
+    "#THAMES##",
+    "######C##",
+    "##CARTOON",
+    "B#####T#U",
+    "O#TODDLER",
+    "R###A#A#S",
+    "DINER#N#E",
+    "E###T#D##",
+    "R###S####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "THAMES",
+      "clue": "River crossed in a famous walk stunt by a magic performer",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dynamo vs Houdini review – these magic tricks are so implausible that they’re just annoying",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/dynamo-vs-houdini-review-steven-frayne",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "SCOTLAND",
+      "clue": "Country featuring a massive rewilding reserve funded by a landmark land gift",
+      "topic": "other",
+      "source": {
+        "title": "Corrections and clarifications",
+        "url": "https://www.theguardian.com/news/2026/dec/20/corrections-and-clarifications",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "CARTOON",
+      "clue": "Animated illustration style invoking a scary reaper figure",
+      "topic": "sports",
+      "source": {
+        "title": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
+        "url": "https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "NURSE",
+      "clue": "Profession of the mother of painter Mick Rooney",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mick Rooney obituary",
+        "url": "https://www.theguardian.com/artanddesign/2026/dec/20/mick-rooney-obituary",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "BORDER",
+      "clue": "International dividing line shared by the Great Lakes",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "TODDLER",
+      "clue": "Young missing child smiling in his superhero costume",
+      "topic": "current_affairs",
+      "source": {
+        "title": "William Tyrrell inquest: coroner delivers open finding over three-year-old’s 2014 disappearance",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "DARTS",
+      "clue": "Championship sport where young players are making waves",
+      "topic": "sports",
+      "source": {
+        "title": "Beau Greaves produces electric comeback to steal Luke Littler’s thunder",
+        "url": "https://www.theguardian.com/sport/2026/dec/20/beau-greaves-gabriel-clemens-luke-littler-pdc-world-championship-darts",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "DINER",
+      "clue": "Historic Route 66 eatery that gained landmark status",
+      "topic": "other",
+      "source": {
+        "title": "Corrections and clarifications",
+        "url": "https://www.theguardian.com/news/2026/dec/20/corrections-and-clarifications",
+        "published_date": "2026-12-20"
+      }
+    }
+  ],
+  "word_metadata": {
+    "1A": {
+      "word_id": "1A",
+      "topic": "entertainment",
+      "answer_length": 6,
+      "difficulty": 0.5,
+      "clue_style": "deep_detail",
+      "answer_in_headline": false,
+      "crossings_count": 1,
+      "evidence_sentence": "Steven Frayne, known as Dynamo when he’s conjuring, has been recklessly straying on to the wrong side of that line since at least 2011, when he walked across the surface of the Thames in a stunt that was so amazing...",
+      "answer_evidence": "Thames",
+      "clue_evidence": "walked across the surface of the Thames"
+    },
+    "2D": {
+      "word_id": "2D",
+      "topic": "other",
+      "answer_length": 8,
+      "difficulty": 0.5,
+      "clue_style": "deep_detail",
+      "answer_in_headline": false,
+      "crossings_count": 3,
+      "evidence_sentence": "Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland",
+      "answer_evidence": "Scotland",
+      "clue_evidence": "rewilding reserve in Scotland"
+    },
+    "3A": {
+      "word_id": "3A",
+      "topic": "sports",
+      "answer_length": 7,
+      "difficulty": 0.5,
+      "clue_style": "deep_detail",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "...heavy clouds, fear looming over them like a figure with a scythe in a Quentin Blake cartoon.",
+      "answer_evidence": "cartoon",
+      "clue_evidence": "Quentin Blake cartoon"
+    },
+    "4D": {
+      "word_id": "4D",
+      "topic": "entertainment",
+      "answer_length": 5,
+      "difficulty": 0.5,
+      "clue_style": "deep_detail",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "...to Elisabeth (nee Blakey), a nurse, and John, a steel fabrication foreman...",
+      "answer_evidence": "nurse",
+      "clue_evidence": "Elisabeth... a nurse"
+    },
+    "5D": {
+      "word_id": "5D",
+      "topic": "current_affairs",
+      "answer_length": 6,
+      "difficulty": 0.5,
+      "clue_style": "paraphrase_indirect",
+      "answer_in_headline": false,
+      "crossings_count": 1,
+      "evidence_sentence": "...on the US-Canadian border within 30 days.",
+      "answer_evidence": "border",
+      "clue_evidence": "US-Canadian border"
+    },
+    "6A": {
+      "word_id": "6A",
+      "topic": "current_affairs",
+      "answer_length": 7,
+      "difficulty": 0.5,
+      "clue_style": "paraphrase_indirect",
+      "answer_in_headline": false,
+      "crossings_count": 3,
+      "evidence_sentence": "A photo of the toddler, smiling in his Spider-Man suit, has embedded itself into Australia’s public memory as his disappearance became one of the country’s most prominent active missing person’s cases.",
+      "answer_evidence": "toddler",
+      "clue_evidence": "three-year-old William Tyrrell disappeared... photo of the toddler"
+    },
+    "7D": {
+      "word_id": "7D",
+      "topic": "sports",
+      "answer_length": 5,
+      "difficulty": 0.5,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "...during this PDC world championship.",
+      "answer_evidence": "darts",
+      "clue_evidence": "where darts is heading"
+    },
+    "8A": {
+      "word_id": "8A",
+      "topic": "other",
+      "answer_length": 5,
+      "difficulty": 0.5,
+      "clue_style": "headline_hook",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "Historic Route 66 diner wins landmark status amid demolition threat",
+      "answer_evidence": "diner",
+      "clue_evidence": "Historic Route 66 diner wins landmark status"
+    }
+  },
+  "layout_score": 8.8,
+  "fallback_stage": "preferred",
+  "policy_version": 0
+}

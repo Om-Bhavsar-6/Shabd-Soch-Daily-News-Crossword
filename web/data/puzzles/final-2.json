@@ -1,0 +1,284 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "##STUDY##",
+    "#####I#D#",
+    "##SCANDAL",
+    "#T###N#R#",
+    "#E#S#E#T#",
+    "#ACTOR###",
+    "#M#A#####",
+    "###G#####",
+    "#OCEAN###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "STUDY",
+      "clue": "Comprehensive research project on IVF success rates",
+      "topic": "other",
+      "source": {
+        "title": "UK study finds Black and Asian women much less likely to have successful IVF",
+        "url": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "DINNER",
+      "clue": "Evening gathering at Mar-a-Lago featuring presidential remarks",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
+        "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "DART",
+      "clue": "Sport involving throwing sharp missiles at a board",
+      "topic": "sports",
+      "source": {
+        "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "SCANDAL",
+      "clue": "Outrageous label given by MPs to private ambulance use",
+      "topic": "other",
+      "source": {
+        "title": "NHS using private ambulance firms to respond to millions of 999 calls",
+        "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "TEAM",
+      "clue": "Local football squad started by youngsters",
+      "topic": "entertainment",
+      "source": {
+        "title": "Barrie Dean obituary",
+        "url": "https://www.theguardian.com/artanddesign/2026/dec/30/barrie-dean-obituary",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "STAGE",
+      "clue": "Platform every darts player wants to compete on",
+      "topic": "sports",
+      "source": {
+        "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "ACTOR",
+      "clue": "Profession Virginie dreamed of pursuing from youth",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+        "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "OCEAN",
+      "clue": "Massive body of water driving global heat releases",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+        "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "DARTS"
+        },
+        {
+          "word": "5D",
+          "guess": "ALDI"
+        },
+        {
+          "word": "6D",
+          "guess": "STAGE"
+        },
+        {
+          "word": "7A",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "2D",
+          "guess": "SUPPER"
+        },
+        {
+          "word": "8A",
+          "guess": "OCEAN"
+        },
+        {
+          "word": "4A",
+          "guess": "SCANDAL"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": "STUDY"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "DINNER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "DARTS"
+        },
+        {
+          "word": "6D",
+          "guess": "STAGE"
+        },
+        {
+          "word": "5D",
+          "guess": "CLUB"
+        },
+        {
+          "word": "8A",
+          "guess": "OCEAN"
+        },
+        {
+          "word": "7A",
+          "guess": "ARTIST"
+        },
+        {
+          "word": "3D",
+          "guess": "DARTS"
+        },
+        {
+          "word": "3D",
+          "guess": "DARTS"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "STUDY"
+        },
+        {
+          "word": "2D",
+          "guess": "DINNER"
+        },
+        {
+          "word": "3D",
+          "guess": "DARTS"
+        },
+        {
+          "word": "5D",
+          "guess": "CLUB"
+        },
+        {
+          "word": "4A",
+          "guess": "ABUSEDF"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "OCEAN"
+        },
+        {
+          "word": "7A",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "4A",
+          "guess": "ABURDLY"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "OCHRE"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "DARTS"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    }
+  ]
+}

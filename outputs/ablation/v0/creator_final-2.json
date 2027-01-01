@@ -1,0 +1,230 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "###BBC#A#",
+    "#####H#L#",
+    "CHESHIRE#",
+    "#A#C#E#X#",
+    "#V#A#S#A#",
+    "#A#N#ANNA",
+    "#N#D###D#",
+    "PALACE#R#",
+    "###L#####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "BBC",
+      "clue": "Broadcaster of the traitorous churn",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Secret Genius of The Traitors review – so pointless even Hannah Fry asks ‘how has this ended up being my job?’",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/the-secret-genius-of-the-traitors-review-so-pointless-even-hannah-fry-asks-how-has-this-ended-up-being-my-job",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "CHIESA",
+      "clue": "Player who delivered beauty for Liverpool",
+      "topic": "sports",
+      "source": {
+        "title": "Aston Villa 2-5 Liverpool: Premier League – as it happened",
+        "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "ALEXANDR",
+      "clue": "Wang who is Meta's chief AI officer",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "CHESHIRE",
+      "clue": "County of Barrie's boyhood",
+      "topic": "entertainment",
+      "source": {
+        "title": "Barrie Dean obituary",
+        "url": "https://www.theguardian.com/artanddesign/2026/dec/30/barrie-dean-obituary",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "HAVANA",
+      "clue": "Capital city mentioned in dispatch",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
+        "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "SCANDAL",
+      "clue": "Word used by MPs for private reliance",
+      "topic": "other",
+      "source": {
+        "title": "NHS using private ambulance firms to respond to millions of 999 calls",
+        "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "ANNA",
+      "clue": "Parry managing director of AACE",
+      "topic": "other",
+      "source": {
+        "title": "Why does the NHS use private ambulances and how much does it pay for them?",
+        "url": "https://www.theguardian.com/society/2026/dec/30/explainer-nhs-use-private-ambulances-health",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "PALACE",
+      "clue": "Alexandra venue hosting the darts",
+      "topic": "sports",
+      "source": {
+        "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "word_metadata": {
+    "1A": {
+      "word_id": "1A",
+      "topic": "entertainment",
+      "answer_length": 3,
+      "difficulty": 0.5,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 1,
+      "evidence_sentence": "Over the past few years, viewers have enjoyed virtually back-to-back series of The Traitors on the BBC, be it in its civilian or celebrity form, with another on the way on 1 January.",
+      "answer_evidence": "BBC",
+      "clue_evidence": "The Traitors on the BBC"
+    },
+    "2D": {
+      "word_id": "2D",
+      "topic": "sports",
+      "answer_length": 6,
+      "difficulty": 0.5,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 3,
+      "evidence_sentence": "“Chiesa was so lovely to watch when he was good, one of those players who promised beauty and delivered just often enough not to be frustrating.",
+      "answer_evidence": "Chiesa",
+      "clue_evidence": "Chiesa was so lovely"
+    },
+    "3D": {
+      "word_id": "3D",
+      "topic": "current_affairs",
+      "answer_length": 8,
+      "difficulty": 0.5,
+      "clue_style": "wordplay_light",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage society.",
+      "answer_evidence": "Alexandr",
+      "clue_evidence": "Alexandr Wang"
+    },
+    "4A": {
+      "word_id": "4A",
+      "topic": "entertainment",
+      "answer_length": 8,
+      "difficulty": 0.5,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 4,
+      "evidence_sentence": "As a boy growing up in Cheshire, Barrie was involved in the birth of what would become Cheadle Town FC.",
+      "answer_evidence": "Cheshire",
+      "clue_evidence": "growing up in Cheshire"
+    },
+    "5D": {
+      "word_id": "5D",
+      "topic": "current_affairs",
+      "answer_length": 6,
+      "difficulty": 0.5,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "And Ruaridh Nicoll has this latest dispatch from Havana: Miguel Díaz-Canel, Cuba’s president, said surrendering to the US was out of the question.",
+      "answer_evidence": "Havana",
+      "clue_evidence": "dispatch from Havana"
+    },
+    "6D": {
+      "word_id": "6D",
+      "topic": "other",
+      "answer_length": 7,
+      "difficulty": 0.5,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "MPs, unions and campaigners warned that the “scandal” of widespread use of for-profit providers showed that the NHS had been left “dangerously dependent” on them.",
+      "answer_evidence": "scandal",
+      "clue_evidence": "the scandal of widespread use"
+    },
+    "7A": {
+      "word_id": "7A",
+      "topic": "other",
+      "answer_length": 4,
+      "difficulty": 0.5,
+      "clue_style": "wordplay_light",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "NHS ambulance services are under “sustained and significant demand for both emergency and non-emergency care”, according to Anna Parry, the managing director of the Association of Ambulance Chief Executives (AACE).",
+      "answer_evidence": "Anna",
+      "clue_evidence": "Anna Parry"
+    },
+    "8A": {
+      "word_id": "8A",
+      "topic": "sports",
+      "answer_length": 6,
+      "difficulty": 0.5,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "The 56-year-old Anderson, victorious here in 2015 and 2016, lost only three legs in another dominant display at Alexandra Palace.",
+      "answer_evidence": "Palace",
+      "clue_evidence": "Alexandra Palace"
+    }
+  },
+  "layout_score": 9.9,
+  "fallback_stage": "preferred",
+  "policy_version": 0
+}

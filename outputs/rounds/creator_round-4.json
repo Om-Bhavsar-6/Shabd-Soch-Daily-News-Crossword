@@ -1,0 +1,230 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-23",
+  "grid": [
+    "##R######",
+    "##U#E##H#",
+    "#ATKINSON",
+    "C#H#S##L#",
+    "O###E##R#",
+    "SHU#NIXON",
+    "M###K##Y#",
+    "O###O##D#",
+    "SORATA###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "RUTH",
+      "clue": "Chef Rogers of River Cafe fame",
+      "topic": "other",
+      "source": {
+        "title": "This year I’m letting go: Christmas will be made by others, and I will merely be another guest at the table | Virginia Trioli",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/24/christmas-events-letting-go-control-virginia-trioli-comment",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "EISENKOT",
+      "clue": "New Israeli prime minister addressed by senators",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Democratic senators call on Eisenkot to lift ban on medical evacuation for ill Palestinians",
+        "url": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "HOLROYD",
+      "clue": "Late witty biographer of literary icons",
+      "topic": "entertainment",
+      "source": {
+        "title": "Michael Holroyd, ‘wise and witty godfather of modern literary biography’, dies aged 91",
+        "url": "https://www.theguardian.com/books/2026/dec/23/michael-holroyd-literary-biography-dies-aged-91",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "ATKINSON",
+      "clue": "Gus in the England seam-bowling quartet",
+      "topic": "sports",
+      "source": {
+        "title": "Ollie Robinson says England are a stronger team without Stokes in bowling lineup",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/ollie-robinson-england-stronger-team-without-ben-stokes-cricket",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "COSMOS",
+      "clue": "New York club pausing operations",
+      "topic": "sports",
+      "source": {
+        "title": "New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
+        "url": "https://www.theguardian.com/football/2026/dec/23/new-york-cosmos-usl-cease-operations",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "SHU",
+      "clue": "Reviewer Les who tested cubes",
+      "topic": "other",
+      "source": {
+        "title": "Our favorite affordable packing cubes just got even cheaper",
+        "url": "https://www.theguardian.com/thefilter-us/2026/dec/23/worth-it-packing-cubes-travel-deals-sales",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "NIXON",
+      "clue": "President supported by Clint in 1972",
+      "topic": "entertainment",
+      "source": {
+        "title": "Most people thought Clint Eastwood was a Republican. The truth was complicated | David Smith",
+        "url": "https://www.theguardian.com/global/2026/dec/23/clint-eastwood-politics",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "SORATA",
+      "clue": "Bolivian town near the trapped miners",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+        "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "word_metadata": {
+    "1D": {
+      "word_id": "1D",
+      "topic": "other",
+      "answer_length": 4,
+      "difficulty": 0.35,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 1,
+      "evidence_sentence": "including a high, mad stack of hazelnut meringues, cream and raspberries from the River Cafe’s Ruth Rogers and Rose Gray.",
+      "answer_evidence": "Ruth",
+      "clue_evidence": "Ruth Rogers"
+    },
+    "2D": {
+      "word_id": "2D",
+      "topic": "current_affairs",
+      "answer_length": 8,
+      "difficulty": 0.45,
+      "clue_style": "headline_hook",
+      "answer_in_headline": true,
+      "crossings_count": 3,
+      "evidence_sentence": "More than 20 Democratic senators are calling on Israel’s new prime minister, Gadi Eisenkot, to lift a ban",
+      "answer_evidence": "Eisenkot",
+      "clue_evidence": "Gadi Eisenkot"
+    },
+    "3D": {
+      "word_id": "3D",
+      "topic": "entertainment",
+      "answer_length": 7,
+      "difficulty": 0.25,
+      "clue_style": "headline_hook",
+      "answer_in_headline": true,
+      "crossings_count": 2,
+      "evidence_sentence": "The influential biographer Michael Holroyd, best known for his portraits of Lytton Strachey, Augustus John and George Bernard Shaw, has died aged 91",
+      "answer_evidence": "Holroyd",
+      "clue_evidence": "Michael Holroyd"
+    },
+    "4A": {
+      "word_id": "4A",
+      "topic": "sports",
+      "answer_length": 8,
+      "difficulty": 0.35,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 3,
+      "evidence_sentence": "also including Gus Atkinson, Jofra Archer and Sonny Baker.",
+      "answer_evidence": "Atkinson",
+      "clue_evidence": "Gus Atkinson"
+    },
+    "5D": {
+      "word_id": "5D",
+      "topic": "sports",
+      "answer_length": 6,
+      "difficulty": 0.35,
+      "clue_style": "headline_hook",
+      "answer_in_headline": true,
+      "crossings_count": 2,
+      "evidence_sentence": "For the third time in a half-century, a club carrying the name of the New York Cosmos is dead",
+      "answer_evidence": "Cosmos",
+      "clue_evidence": "New York Cosmos"
+    },
+    "6A": {
+      "word_id": "6A",
+      "topic": "other",
+      "answer_length": 3,
+      "difficulty": 0.35,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 1,
+      "evidence_sentence": "Amazon Basics’s polyester packing cubes impressed Les Shu, a reviewer, with their utility",
+      "answer_evidence": "Shu",
+      "clue_evidence": "Les Shu"
+    },
+    "7A": {
+      "word_id": "7A",
+      "topic": "entertainment",
+      "answer_length": 5,
+      "difficulty": 0.25,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "Clint Eastwood supported Nixon in his 1972 Landslide Re-Election",
+      "answer_evidence": "Nixon",
+      "clue_evidence": "supported Nixon"
+    },
+    "8A": {
+      "word_id": "8A",
+      "topic": "current_affairs",
+      "answer_length": 6,
+      "difficulty": 0.45,
+      "clue_style": "paraphrase_indirect",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "according to Eustaquio Huayta, the mayor of Sorata, 92 miles north of the country’s administrative capital",
+      "answer_evidence": "Sorata",
+      "clue_evidence": "mayor of Sorata"
+    }
+  },
+  "layout_score": 13.15,
+  "fallback_stage": "preferred",
+  "policy_version": 3
+}

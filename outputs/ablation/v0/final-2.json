@@ -1,0 +1,280 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "###BBC#A#",
+    "#####H#L#",
+    "CHESHIRE#",
+    "#A#C#E#X#",
+    "#V#A#S#A#",
+    "#A#N#ANNA",
+    "#N#D###D#",
+    "PALACE#R#",
+    "###L#####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "BBC",
+      "clue": "Broadcaster of the traitorous churn",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Secret Genius of The Traitors review – so pointless even Hannah Fry asks ‘how has this ended up being my job?’",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/the-secret-genius-of-the-traitors-review-so-pointless-even-hannah-fry-asks-how-has-this-ended-up-being-my-job",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "CHIESA",
+      "clue": "Player who delivered beauty for Liverpool",
+      "topic": "sports",
+      "source": {
+        "title": "Aston Villa 2-5 Liverpool: Premier League – as it happened",
+        "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "ALEXANDR",
+      "clue": "Wang who is Meta's chief AI officer",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "CHESHIRE",
+      "clue": "County of Barrie's boyhood",
+      "topic": "entertainment",
+      "source": {
+        "title": "Barrie Dean obituary",
+        "url": "https://www.theguardian.com/artanddesign/2026/dec/30/barrie-dean-obituary",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "HAVANA",
+      "clue": "Capital city mentioned in dispatch",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
+        "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "SCANDAL",
+      "clue": "Word used by MPs for private reliance",
+      "topic": "other",
+      "source": {
+        "title": "NHS using private ambulance firms to respond to millions of 999 calls",
+        "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "ANNA",
+      "clue": "Parry managing director of AACE",
+      "topic": "other",
+      "source": {
+        "title": "Why does the NHS use private ambulances and how much does it pay for them?",
+        "url": "https://www.theguardian.com/society/2026/dec/30/explainer-nhs-use-private-ambulances-health",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "PALACE",
+      "clue": "Alexandra venue hosting the darts",
+      "topic": "sports",
+      "source": {
+        "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "CHIESA"
+        },
+        {
+          "word": "8A",
+          "guess": "PALACE"
+        },
+        {
+          "word": "4A",
+          "guess": "CHESHIRE"
+        },
+        {
+          "word": "3D",
+          "guess": "YAN"
+        },
+        {
+          "word": "7A",
+          "guess": "ANON"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "CHESHIRE"
+        },
+        {
+          "word": "8A",
+          "guess": "PALACE"
+        },
+        {
+          "word": "2D",
+          "guess": "SALADA"
+        },
+        {
+          "word": "7A",
+          "guess": "JOHN"
+        },
+        {
+          "word": "1A",
+          "guess": "BBC"
+        },
+        {
+          "word": "2D",
+          "guess": "CAICED"
+        },
+        {
+          "word": "3D",
+          "guess": "YANMEIWANG"
+        },
+        {
+          "word": "5D",
+          "guess": "HAVANA"
+        },
+        {
+          "word": "6D",
+          "guess": "SULLIVAN"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "ALEXANDR"
+        },
+        {
+          "word": "2D",
+          "guess": "SALAHI"
+        },
+        {
+          "word": "7A",
+          "guess": "APEX"
+        },
+        {
+          "word": "1A",
+          "guess": "BBC"
+        },
+        {
+          "word": "4A",
+          "guess": "BARNSTAP"
+        },
+        {
+          "word": "5D",
+          "guess": "HAVANA"
+        },
+        {
+          "word": "6D",
+          "guess": "AUTONOM"
+        },
+        {
+          "word": "8A",
+          "guess": "PALACE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "CHIEFS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "CHADWICK"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    }
+  ]
+}

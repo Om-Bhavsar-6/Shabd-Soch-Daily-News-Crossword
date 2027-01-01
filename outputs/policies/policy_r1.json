@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "parent_version": 0,
+  "topic_targets": {
+    "sports": 2,
+    "entertainment": 2,
+    "current_affairs": 2,
+    "other": 2
+  },
+  "difficulty_by_topic": {
+    "sports": 0.4,
+    "entertainment": 0.3,
+    "current_affairs": 0.4,
+    "other": 0.4
+  },
+  "clue_style_weights": {
+    "headline_hook": 0.3,
+    "definition": 0.35,
+    "deep_detail": 0.1,
+    "paraphrase_indirect": 0.15,
+    "wordplay_light": 0.1
+  },
+  "answer_in_headline_policy": "allow",
+  "grid_prefs": {
+    "min_intersections": 7,
+    "prefer_accessible_hubs": true,
+    "min_word_len": 3,
+    "max_word_len": 8,
+    "w_connectivity": 1.0,
+    "w_accessibility": 0.5,
+    "w_topic_balance": 2.0,
+    "w_difficulty_penalty": 0.5
+  },
+  "learned_guidelines": [
+    "Prioritise clearer definitions and headline hooks over obscure deep detail or paraphrase clues to improve baseline solve rates.",
+    "Ensure entertainment and sports target words use more accessible entry points to prevent zero-solve bottlenecks."
+  ],
+  "notes": "All three personas fell short of the 5-6 word target band in round 1, with entertainment_fan failing completely at 0 solves and multiple words completely unsolved. Decreasing difficulty across topics, weighting definition and headline_hook styles higher, and enabling accessible hub preferences will "
+}

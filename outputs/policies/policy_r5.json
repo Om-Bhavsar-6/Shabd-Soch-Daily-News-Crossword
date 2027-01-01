@@ -1,0 +1,43 @@
+{
+  "version": 5,
+  "parent_version": 2,
+  "topic_targets": {
+    "sports": 2,
+    "entertainment": 2,
+    "current_affairs": 2,
+    "other": 2
+  },
+  "difficulty_by_topic": {
+    "sports": 0.3,
+    "entertainment": 0.2,
+    "current_affairs": 0.35,
+    "other": 0.3
+  },
+  "clue_style_weights": {
+    "headline_hook": 0.3,
+    "definition": 0.45,
+    "deep_detail": 0.1,
+    "paraphrase_indirect": 0.05,
+    "wordplay_light": 0.1
+  },
+  "answer_in_headline_policy": "avoid",
+  "grid_prefs": {
+    "min_intersections": 9,
+    "prefer_accessible_hubs": true,
+    "min_word_len": 3,
+    "max_word_len": 8,
+    "w_connectivity": 1.0,
+    "w_accessibility": 0.5,
+    "w_topic_balance": 2.0,
+    "w_difficulty_penalty": 0.5
+  },
+  "learned_guidelines": [
+    "Prioritise clearer definitions and headline hooks over obscure deep detail or paraphrase clues to improve baseline solve rates.",
+    "Ensure entertainment and sports target words use more accessible entry points to prevent zero-solve bottlenecks.",
+    "Avoid answer_in_headline traps that lead to complete failure across all personas.",
+    "Increase grid intersection minimums to provide more crossing letter assists for difficult clues.",
+    "Reduce indirect paraphrase weight and favor direct definitions and accessible headline hooks to prevent universal word stalls.",
+    "Increase minimum grid intersections to 10 to guarantee more letter assists for difficult words."
+  ],
+  "notes": "All three personas scored 4 words solved in round 5, failing to reach the 5-6 word target band due to universal failures on words 2A, 2D, 4D, and 6A. Reducing difficulty targets across all topics, shifting weight away from indirect paraphrases toward definitions, and bumping minimum intersections to"
+}

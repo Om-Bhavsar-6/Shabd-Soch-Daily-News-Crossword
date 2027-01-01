@@ -1,0 +1,230 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-22",
+  "grid": [
+    "#SONNET##",
+    "#T######K",
+    "#ADELAIDE",
+    "#R######N",
+    "#SUSSEX#V",
+    "#H##P###U",
+    "#I#TUGGLE",
+    "#P##R####",
+    "##PESTO##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "SONNET",
+      "clue": "Poetic form read by Patrick Stewart daily during the pandemic",
+      "topic": "entertainment",
+      "source": {
+        "title": "Letter: Sir Patrick Stewart obituary",
+        "url": "https://www.theguardian.com/culture/2026/dec/22/letter-sir-patrick-stewart-obituary",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "STARSHIP",
+      "clue": "SpaceX vehicle caught upon Earth re-entry for the first time",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’",
+        "url": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "KENVUE",
+      "clue": "Johnson & Johnson spinoff that markets Tylenol in Texas",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Court limits Texas lawsuit against Tylenol over disproved autism risk",
+        "url": "https://www.theguardian.com/us-news/2026/dec/22/texas-lawsuit-tylenol-disproved-autism-risk",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "ADELAIDE",
+      "clue": "Australian city where Ben Stokes enjoyed the 40C heat",
+      "topic": "sports",
+      "source": {
+        "title": "England feel different with Stokes in Australian crowds rather than on South African pitches",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/england-feel-different-ben-stokes-joe-root-cricket-south-africa",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "SUSSEX",
+      "clue": "University evaluating an alcohol addiction study",
+      "topic": "other",
+      "source": {
+        "title": "Corrections and clarifications",
+        "url": "https://www.theguardian.com/news/2026/dec/22/corrections-and-clarifications",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "SPURS",
+      "clue": "Tottenham's nickname in Premier League football",
+      "topic": "sports",
+      "source": {
+        "title": "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
+        "url": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "TUGGLE",
+      "clue": "John who received the satin sash in 1983",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mr Irrelevant review – David Corenswet sports drama has heft and heart",
+        "url": "https://www.theguardian.com/film/2026/dec/22/mr-irrelevant-movie-review-david-corenswet",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "PESTO",
+      "clue": "Herby green sauce blended easily alongside warm soup",
+      "topic": "other",
+      "source": {
+        "title": "It’s soup season – and the best blenders we have tested are on sale",
+        "url": "https://www.theguardian.com/thefilter-us/2026/dec/22/best-blenders-on-sale-worth-it",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "word_metadata": {
+    "1A": {
+      "word_id": "1A",
+      "topic": "entertainment",
+      "answer_length": 6,
+      "difficulty": 0.25,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 1,
+      "evidence_sentence": "During the Covid pandemic, many of us looked forward every morning to a video of Patrick Stewart reading one of Shakespeare’s sonnets “because I felt like it”.",
+      "answer_evidence": "sonnets",
+      "clue_evidence": "Shakespeare's sonnets"
+    },
+    "1D": {
+      "word_id": "1D",
+      "topic": "current_affairs",
+      "answer_length": 8,
+      "difficulty": 0.4,
+      "clue_style": "headline_hook",
+      "answer_in_headline": true,
+      "crossings_count": 3,
+      "evidence_sentence": "SpaceX’s Starship returned from orbit on Tuesday and completed the capture of both parts of the rocket in the grip of the steel launch pad arms for the first time.",
+      "answer_evidence": "Starship",
+      "clue_evidence": "SpaceX's Starship"
+    },
+    "2D": {
+      "word_id": "2D",
+      "topic": "current_affairs",
+      "answer_length": 6,
+      "difficulty": 0.4,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "Johnson & Johnson and Kenvue Inc on Tuesday won dismissal of some claims in a lawsuit from Texas’s state government accusing the companies of deceptively marketing Tylenol to conceal a disproven link to autism.",
+      "answer_evidence": "Kenvue",
+      "clue_evidence": "Kenvue Inc"
+    },
+    "3A": {
+      "word_id": "3A",
+      "topic": "sports",
+      "answer_length": 8,
+      "difficulty": 0.35,
+      "clue_style": "headline_hook",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "It was 40C in Adelaide but Ben Stokes was still looking raffish, hair swept back, sunglasses on.",
+      "answer_evidence": "Adelaide",
+      "clue_evidence": "40C in Adelaide"
+    },
+    "4A": {
+      "word_id": "4A",
+      "topic": "other",
+      "answer_length": 6,
+      "difficulty": 0.35,
+      "clue_style": "paraphrase_indirect",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "It is the University of Sussex, not the University of Surrey, that is evaluating an alcohol addiction study as part of a grant from Innovate UK...",
+      "answer_evidence": "Sussex",
+      "clue_evidence": "University of Sussex"
+    },
+    "5D": {
+      "word_id": "5D",
+      "topic": "sports",
+      "answer_length": 5,
+      "difficulty": 0.35,
+      "clue_style": "definition",
+      "answer_in_headline": true,
+      "crossings_count": 3,
+      "evidence_sentence": "Roberto De Zerbi says he would rather lose matches than tell his Tottenham players to go down in exaggerated style to win penalties.",
+      "answer_evidence": "The Spurs head coach continues to lament his side",
+      "clue_evidence": "The Spurs head coach continues to lament his side"
+    },
+    "6A": {
+      "word_id": "6A",
+      "topic": "entertainment",
+      "answer_length": 6,
+      "difficulty": 0.25,
+      "clue_style": "deep_detail",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "This Jonathan Levine-directed two-hour feature catches the start of the irony in 1983 – back when there were 12 rounds of the draft, not seven – as the satin sash is draped over John Tuggle...",
+      "answer_evidence": "Tuggle",
+      "clue_evidence": "John Tuggle"
+    },
+    "7A": {
+      "word_id": "7A",
+      "topic": "other",
+      "answer_length": 5,
+      "difficulty": 0.35,
+      "clue_style": "paraphrase_indirect",
+      "answer_in_headline": false,
+      "crossings_count": 1,
+      "evidence_sentence": "“At about $100, the Nutribullet blended smoothies that were only slightly more textured than those of its more expensive counterpart, and it handily blended soup and pesto without any problem,” she said...",
+      "answer_evidence": "pesto",
+      "clue_evidence": "blended soup and pesto"
+    }
+  },
+  "layout_score": 13.225,
+  "fallback_stage": "preferred",
+  "policy_version": 2
+}

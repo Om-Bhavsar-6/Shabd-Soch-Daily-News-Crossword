@@ -1,0 +1,15 @@
+{
+  "training_dates": [
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24"
+  ],
+  "evaluation_dates": [
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+  ],
+  "note": "Illustrative disjoint split before Guardian probe. Run `python -m shabd_soch probe-news` to verify exact-date coverage before locking final run."
+}

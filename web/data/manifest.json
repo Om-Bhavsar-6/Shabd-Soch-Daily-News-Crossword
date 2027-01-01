@@ -1,0 +1,96 @@
+{
+  "puzzles": [
+    {
+      "id": "final-1",
+      "title": "Final 1",
+      "subtitle": "2026-12-29",
+      "group": "Final",
+      "kind": "news",
+      "file": "data/puzzles/final-1.json",
+      "size": 9,
+      "word_count": 8
+    },
+    {
+      "id": "final-2",
+      "title": "Final 2",
+      "subtitle": "2026-12-30",
+      "group": "Final",
+      "kind": "news",
+      "file": "data/puzzles/final-2.json",
+      "size": 9,
+      "word_count": 8
+    },
+    {
+      "id": "final-3",
+      "title": "Final 3",
+      "subtitle": "2026-12-31",
+      "group": "Final",
+      "kind": "news",
+      "file": "data/puzzles/final-3.json",
+      "size": 9,
+      "word_count": 8
+    },
+    {
+      "id": "round-1",
+      "title": "Round 1",
+      "subtitle": "2026-12-20",
+      "group": "Training Rounds",
+      "kind": "news",
+      "file": "data/puzzles/round-1.json",
+      "size": 9,
+      "word_count": 8
+    },
+    {
+      "id": "round-2",
+      "title": "Round 2",
+      "subtitle": "2026-12-21",
+      "group": "Training Rounds",
+      "kind": "news",
+      "file": "data/puzzles/round-2.json",
+      "size": 9,
+      "word_count": 8
+    },
+    {
+      "id": "round-3",
+      "title": "Round 3",
+      "subtitle": "2026-12-22",
+      "group": "Training Rounds",
+      "kind": "news",
+      "file": "data/puzzles/round-3.json",
+      "size": 9,
+      "word_count": 8
+    },
+    {
+      "id": "round-4",
+      "title": "Round 4",
+      "subtitle": "2026-12-23",
+      "group": "Training Rounds",
+      "kind": "news",
+      "file": "data/puzzles/round-4.json",
+      "size": 9,
+      "word_count": 8
+    },
+    {
+      "id": "round-5",
+      "title": "Round 5",
+      "subtitle": "2026-12-24",
+      "group": "Training Rounds",
+      "kind": "news",
+      "file": "data/puzzles/round-5.json",
+      "size": 9,
+      "word_count": 8
+    },
+    {
+      "id": "classic-medium_animals_medium",
+      "title": "Classic: Animals",
+      "subtitle": "15\u00d715 \u00b7 Medium",
+      "group": "Classic (APIverve)",
+      "kind": "classic",
+      "file": "data/puzzles/classic_medium_animals_medium.json",
+      "size": 15,
+      "word_count": 20
+    }
+  ],
+  "has_log": true,
+  "has_ablation": true
+}

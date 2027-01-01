@@ -1,0 +1,230 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "K#I######",
+    "UKRAINE#C",
+    "S#A###I#R",
+    "H#Q#T#S#O",
+    "N##LAKERS",
+    "E###H#N#S",
+    "R###O#K##",
+    "#GREENOCK",
+    "######T##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "KUSHNER",
+      "clue": "Envoy to peace negotiations described as a grandmaster of politics",
+      "topic": "other",
+      "source": {
+        "title": "The Guardian view on Russia: an insecure Putin will rely more on provocation | Editorial",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/29/the-guardian-view-on-russia-an-insecure-putin-will-rely-more-on-provocation",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "IRAQ",
+      "clue": "Modern-day country housing ancient Mesopotamia",
+      "topic": "entertainment",
+      "source": {
+        "title": "A book bound in human skin and a dog that convicted a killer: tell us about Australia’s strangest museum exhibits",
+        "url": "https://www.theguardian.com/culture/2026/dec/30/a-book-bound-in-human-skin-and-a-dog-that-convicted-a-killer-tell-us-about-australias-strangest-museum-exhibits",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "UKRAINE",
+      "clue": "Country subjected to a war investigated by journalists",
+      "topic": "other",
+      "source": {
+        "title": "‘I wouldn’t have known where to begin’: how our journalists combined skills to investigate Russia’s war deaths",
+        "url": "https://www.theguardian.com/membership/2026/dec/29/combining-different-skills-to-investigate-russias-war-deaths",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "EISENKOT",
+      "clue": "Israel's new prime minister taking power in December",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+        "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "CROSS",
+      "clue": "Darts champion who ended a record run",
+      "topic": "sports",
+      "source": {
+        "title": "PDC World Darts last 16: Littler beats Dekker after Cross defeats Greaves – as it happened",
+        "url": "https://www.theguardian.com/sport/live/2026/dec/29/pdc-world-darts-last-16-beau-greaves-v-rob-cross-luke-littler-v-cor-dekker-live",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "TAHOE",
+      "clue": "Lake home to a major northern California ski resort",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
+        "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "LAKERS",
+      "clue": "LeBron James recruited Anthony to this team in 2019",
+      "topic": "sports",
+      "source": {
+        "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "GREENOCK",
+      "clue": "Working-class Scottish upbringing town for a screenwriter",
+      "topic": "entertainment",
+      "source": {
+        "title": "Peter McDougall obituary",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/peter-mcdougall-obituary",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "word_metadata": {
+    "1D": {
+      "word_id": "1D",
+      "topic": "other",
+      "answer_length": 7,
+      "difficulty": 0.5,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 1,
+      "evidence_sentence": "These are not the manoeuvres of a “grandmaster of politics”, which is how Jared Kushner, Mr Trump’s son-in-law and envoy to peace negotiations, recently described Mr Putin.",
+      "answer_evidence": "Kushner",
+      "clue_evidence": "Jared Kushner"
+    },
+    "2D": {
+      "word_id": "2D",
+      "topic": "entertainment",
+      "answer_length": 4,
+      "difficulty": 0.5,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 1,
+      "evidence_sentence": "The world’s first museum was in ancient Mesopotamia (modern-day Iraq and surrounding areas) and was curated by priestess and princess Ennigaldi-Nanna.",
+      "answer_evidence": "Iraq",
+      "clue_evidence": "modern-day Iraq"
+    },
+    "3A": {
+      "word_id": "3A",
+      "topic": "other",
+      "answer_length": 7,
+      "difficulty": 0.5,
+      "clue_style": "headline_hook",
+      "answer_in_headline": false,
+      "crossings_count": 3,
+      "evidence_sentence": "As well as revealing that Russia has lost more than 460,000 soldiers since invading Ukraine almost five years ago, their joint reporting brought other truths to light as they used their different skills to draw out insights and leads from a leaked cache of more than 11m death certificates.",
+      "answer_evidence": "Ukraine",
+      "clue_evidence": "invading Ukraine"
+    },
+    "4D": {
+      "word_id": "4D",
+      "topic": "current_affairs",
+      "answer_length": 8,
+      "difficulty": 0.5,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 3,
+      "evidence_sentence": "More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new prime minister, Gadi Eisenkot, took power on 10 December.",
+      "answer_evidence": "Eisenkot",
+      "clue_evidence": "Gadi Eisenkot, took power"
+    },
+    "5D": {
+      "word_id": "5D",
+      "topic": "sports",
+      "answer_length": 5,
+      "difficulty": 0.5,
+      "clue_style": "definition",
+      "answer_in_headline": true,
+      "crossings_count": 1,
+      "evidence_sentence": "Rob Cross put an end to Beau Greaves’s record-breaking run at the PDC World Darts Championship, denying the 22-year-old the chance of a dream quarter-final against Luke Littler with a polished 4-2 at Alexandra Palace.",
+      "answer_evidence": "Rob Cross",
+      "clue_evidence": "Rob Cross put an end to Beau Greaves’s record-breaking run"
+    },
+    "6D": {
+      "word_id": "6D",
+      "topic": "current_affairs",
+      "answer_length": 5,
+      "difficulty": 0.5,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "The largest ski resort in Lake Tahoe, a major winter sports hub in northern California, announced that its slopes would be closed on Wednesday, and pos",
+      "answer_evidence": "Tahoe",
+      "clue_evidence": "Lake Tahoe"
+    },
+    "7A": {
+      "word_id": "7A",
+      "topic": "sports",
+      "answer_length": 6,
+      "difficulty": 0.5,
+      "clue_style": "paraphrase_indirect",
+      "answer_in_headline": false,
+      "crossings_count": 3,
+      "evidence_sentence": "LeBron James recruited Davis to the Lakers in 2019, where he served as perhaps the best teammate the King has ever had, and played one particularly remarkable, MVP-caliber season in 2020.",
+      "answer_evidence": "Lakers",
+      "clue_evidence": "recruited Davis to the Lakers"
+    },
+    "8A": {
+      "word_id": "8A",
+      "topic": "entertainment",
+      "answer_length": 8,
+      "difficulty": 0.5,
+      "clue_style": "deep_detail",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "He drew on his working-class upbringing in Greenock, outside Glasgow, and jobs in Clydeside shipyards to depict violence, religious bigotry and the language of the streets on television.",
+      "answer_evidence": "Greenock",
+      "clue_evidence": "working-class upbringing in Greenock"
+    }
+  },
+  "layout_score": 8.8,
+  "fallback_stage": "preferred",
+  "policy_version": 0
+}

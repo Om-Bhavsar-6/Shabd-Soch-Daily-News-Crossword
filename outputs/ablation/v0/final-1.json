@@ -1,0 +1,280 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "K#I######",
+    "UKRAINE#C",
+    "S#A###I#R",
+    "H#Q#T#S#O",
+    "N##LAKERS",
+    "E###H#N#S",
+    "R###O#K##",
+    "#GREENOCK",
+    "######T##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "KUSHNER",
+      "clue": "Envoy to peace negotiations described as a grandmaster of politics",
+      "topic": "other",
+      "source": {
+        "title": "The Guardian view on Russia: an insecure Putin will rely more on provocation | Editorial",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/29/the-guardian-view-on-russia-an-insecure-putin-will-rely-more-on-provocation",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "IRAQ",
+      "clue": "Modern-day country housing ancient Mesopotamia",
+      "topic": "entertainment",
+      "source": {
+        "title": "A book bound in human skin and a dog that convicted a killer: tell us about Australia’s strangest museum exhibits",
+        "url": "https://www.theguardian.com/culture/2026/dec/30/a-book-bound-in-human-skin-and-a-dog-that-convicted-a-killer-tell-us-about-australias-strangest-museum-exhibits",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "UKRAINE",
+      "clue": "Country subjected to a war investigated by journalists",
+      "topic": "other",
+      "source": {
+        "title": "‘I wouldn’t have known where to begin’: how our journalists combined skills to investigate Russia’s war deaths",
+        "url": "https://www.theguardian.com/membership/2026/dec/29/combining-different-skills-to-investigate-russias-war-deaths",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "EISENKOT",
+      "clue": "Israel's new prime minister taking power in December",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+        "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "CROSS",
+      "clue": "Darts champion who ended a record run",
+      "topic": "sports",
+      "source": {
+        "title": "PDC World Darts last 16: Littler beats Dekker after Cross defeats Greaves – as it happened",
+        "url": "https://www.theguardian.com/sport/live/2026/dec/29/pdc-world-darts-last-16-beau-greaves-v-rob-cross-luke-littler-v-cor-dekker-live",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "TAHOE",
+      "clue": "Lake home to a major northern California ski resort",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
+        "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "LAKERS",
+      "clue": "LeBron James recruited Anthony to this team in 2019",
+      "topic": "sports",
+      "source": {
+        "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "GREENOCK",
+      "clue": "Working-class Scottish upbringing town for a screenwriter",
+      "topic": "entertainment",
+      "source": {
+        "title": "Peter McDougall obituary",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/peter-mcdougall-obituary",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "LAKERS"
+        },
+        {
+          "word": "5D",
+          "guess": "CROSS"
+        },
+        {
+          "word": "6D",
+          "guess": "TAHOE"
+        },
+        {
+          "word": "8A",
+          "guess": "GREENOCK"
+        },
+        {
+          "word": "2D",
+          "guess": "IRAQ"
+        },
+        {
+          "word": "3A",
+          "guess": "UKRAINE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "LAKERS"
+        },
+        {
+          "word": "6D",
+          "guess": "TAHOE"
+        },
+        {
+          "word": "5D",
+          "guess": "CROSS"
+        },
+        {
+          "word": "2D",
+          "guess": "IRAQ"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": "UKRAINE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "IRAQ"
+        },
+        {
+          "word": "7A",
+          "guess": "LAKERS"
+        },
+        {
+          "word": "3A",
+          "guess": "UKRAINE"
+        },
+        {
+          "word": "8A",
+          "guess": "PAISLEY"
+        },
+        {
+          "word": "1D",
+          "guess": "RUTTELL"
+        },
+        {
+          "word": "4D",
+          "guess": "EISENKOT"
+        },
+        {
+          "word": "6D",
+          "guess": "TAHOE"
+        },
+        {
+          "word": "5D",
+          "guess": "LITTL"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "LAMMY"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    }
+  ]
+}

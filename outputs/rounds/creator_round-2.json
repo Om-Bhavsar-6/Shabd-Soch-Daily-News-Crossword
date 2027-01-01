@@ -1,0 +1,230 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-21",
+  "grid": [
+    "##G######",
+    "C#U##M##J",
+    "ALYSSON#O",
+    "R#A##N##A",
+    "N#N#COWAN",
+    "I#A##P##N",
+    "V##V#O##E",
+    "A#HAMLET#",
+    "L##R#Y###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "GUYANA",
+      "clue": "South American homeland of Catherine Pollard",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+        "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "CARNIVAL",
+      "clue": "Glasgow festive fair shut down after accident",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Inspectors had already shut two rides at Glasgow funfair where woman was badly injured",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "MONOPOLY",
+      "clue": "Classic real estate trading board game",
+      "topic": "other",
+      "source": {
+        "title": "The 32 best family board games in the US for 2027, according to experts",
+        "url": "https://www.theguardian.com/thefilter-us/2025/dec/22/best-family-board-games",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "JOANNE",
+      "clue": "Brave woman hailed as a hero of our times",
+      "topic": "other",
+      "source": {
+        "title": "Joanne Young called ‘hero of our times’ as ex-husband jailed for drugging and raping her",
+        "url": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "ALYSSON",
+      "clue": "Villa goalscorer with a ruthless double",
+      "topic": "sports",
+      "source": {
+        "title": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
+        "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "COWAN",
+      "clue": "Novelist Andrew whose first book was Pig",
+      "topic": "entertainment",
+      "source": {
+        "title": "Andrew Cowan obituary",
+        "url": "https://www.theguardian.com/books/2026/dec/21/andrew-cowan-obituary",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 7,
+      "col": 4,
+      "answer": "VAR",
+      "clue": "Video assistant referee system",
+      "topic": "sports",
+      "source": {
+        "title": "Chelsea 0-2 Aston Villa: Premier League – as it happened",
+        "url": "https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premier-league-live-score-updates",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "HAMLET",
+      "clue": "Shakespearean play featuring a gravedigger",
+      "topic": "entertainment",
+      "source": {
+        "title": "Letters: Sir Stanley Wells obituary",
+        "url": "https://www.theguardian.com/culture/2026/dec/21/letters-sir-stanley-wells-obituary",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "word_metadata": {
+    "1D": {
+      "word_id": "1D",
+      "topic": "current_affairs",
+      "answer_length": 6,
+      "difficulty": 0.4,
+      "clue_style": "deep_detail",
+      "answer_in_headline": false,
+      "crossings_count": 1,
+      "evidence_sentence": "Pollard, 66, is from Guyana and has worked at the UN for 37 years.",
+      "answer_evidence": "Guyana",
+      "clue_evidence": "is from Guyana"
+    },
+    "2D": {
+      "word_id": "2D",
+      "topic": "current_affairs",
+      "answer_length": 8,
+      "difficulty": 0.4,
+      "clue_style": "paraphrase_indirect",
+      "answer_in_headline": false,
+      "crossings_count": 1,
+      "evidence_sentence": "Safety inspectors shut down two rides at a funfair in Glasgow the day before a serious accident on a third ride left a woman with life-threatening injuries.",
+      "answer_evidence": "Carnival",
+      "clue_evidence": "Irn-Bru Carnival"
+    },
+    "3D": {
+      "word_id": "3D",
+      "topic": "other",
+      "answer_length": 8,
+      "difficulty": 0.4,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 3,
+      "evidence_sentence": "You could opt for classics such as Monopoly and Scrabble of course, but there is so much variety and diversity in modern board games that you would be missing out.",
+      "answer_evidence": "Monopoly",
+      "clue_evidence": "Monopoly"
+    },
+    "4D": {
+      "word_id": "4D",
+      "topic": "other",
+      "answer_length": 6,
+      "difficulty": 0.4,
+      "clue_style": "headline_hook",
+      "answer_in_headline": true,
+      "crossings_count": 1,
+      "evidence_sentence": "Joanne Young called ‘hero of our times’ as ex-husband jailed for drugging and raping her",
+      "answer_evidence": "Joanne",
+      "clue_evidence": "Joanne Young"
+    },
+    "5A": {
+      "word_id": "5A",
+      "topic": "sports",
+      "answer_length": 7,
+      "difficulty": 0.4,
+      "clue_style": "headline_hook",
+      "answer_in_headline": true,
+      "crossings_count": 3,
+      "evidence_sentence": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
+      "answer_evidence": "Alysson",
+      "clue_evidence": "Alysson's double"
+    },
+    "6A": {
+      "word_id": "6A",
+      "topic": "entertainment",
+      "answer_length": 5,
+      "difficulty": 0.3,
+      "clue_style": "definition",
+      "answer_in_headline": true,
+      "crossings_count": 2,
+      "evidence_sentence": "My friend and colleague Andrew Cowan, who has died aged 65 of colon cancer, was a novelist; his first book, Pig, won the Sunday Times young writer of the year award.",
+      "answer_evidence": "Cowan",
+      "clue_evidence": "Andrew Cowan"
+    },
+    "7D": {
+      "word_id": "7D",
+      "topic": "sports",
+      "answer_length": 3,
+      "difficulty": 0.4,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 1,
+      "evidence_sentence": "what I am seeing in the Premier League is that VAR intervenes when it is a clear and obvious mistake",
+      "answer_evidence": "VAR",
+      "clue_evidence": "VAR"
+    },
+    "8A": {
+      "word_id": "8A",
+      "topic": "entertainment",
+      "answer_length": 6,
+      "difficulty": 0.3,
+      "clue_style": "definition",
+      "answer_in_headline": false,
+      "crossings_count": 2,
+      "evidence_sentence": "In Hamlet, for example, when the gravedigger comments on Ophelia’s death, “It must be se offendendo, it cannot be else”, Mr Church discovered an Italian suspect and a girl called Else.",
+      "answer_evidence": "Hamlet",
+      "clue_evidence": "In Hamlet"
+    }
+  },
+  "layout_score": 11.4,
+  "fallback_stage": "preferred",
+  "policy_version": 1
+}

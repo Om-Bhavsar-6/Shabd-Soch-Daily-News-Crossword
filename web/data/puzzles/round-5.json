@@ -1,0 +1,292 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-24",
+  "grid": [
+    "#########",
+    "#####W###",
+    "###PLANT#",
+    "###R#V###",
+    "##SIRENS#",
+    "###N###I#",
+    "###CINEMA",
+    "LANE###O#",
+    "#####MINT"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "WAVE",
+      "clue": "Metaphorical surge when inspiration struck",
+      "topic": "entertainment",
+      "source": {
+        "title": "Olivia Byard obituary",
+        "url": "https://www.theguardian.com/books/2026/dec/24/olivia-byard-obituary",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "PLANT",
+      "clue": "Gargantuan greenery requiring its own zip code",
+      "topic": "other",
+      "source": {
+        "title": "The expert rules of regifting and how to do it tastefully: ‘Tread carefully’",
+        "url": "https://www.theguardian.com/thefilter-us/2026/dec/24/how-to-regift",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "PRINCE",
+      "clue": "Royal observer unimpressed by a broken-up squad",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League: 10 things to look out for this weekend",
+        "url": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "SIRENS",
+      "clue": "Audible warning devices activated on the police vehicle",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pedestrian, 18, dies after being hit by marked police car in south London",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "SIMON",
+      "clue": "Bowler who took ten wickets on a turning pitch",
+      "topic": "sports",
+      "source": {
+        "title": "Fearless Tribe’s debut reminded me of Alastair Cook and he must keep England place if fit | Mark Ramprakash",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-england-south-africa-cricket-second-test-alastair-cook",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "CINEMA",
+      "clue": "Art form and industry spanning European screens",
+      "topic": "entertainment",
+      "source": {
+        "title": "Márta Mészáros obituary",
+        "url": "https://www.theguardian.com/film/2026/dec/24/marta-meszaros-obituary",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "LANE",
+      "clue": "South London road where the tragic collision occurred",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pedestrian, 18, dies after being hit by marked police car in south London",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "answer": "MINT",
+      "clue": "Wafer-thin after-dinner treat",
+      "topic": "other",
+      "source": {
+        "title": "Overstuffed? How to reduce that bloated feeling when you’re too full at Christmas",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/overstuffed-how-to-reduce-that-bloating-feeling-when-youre-too-full-at-christmas",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "MUTIA"
+        },
+        {
+          "word": "3A",
+          "guess": "SIRENS"
+        },
+        {
+          "word": "6A",
+          "guess": "BRIX"
+        },
+        {
+          "word": "2A",
+          "guess": "TAMAR"
+        },
+        {
+          "word": "1D",
+          "guess": "WAVE"
+        },
+        {
+          "word": "5A",
+          "guess": "CINEMA"
+        },
+        {
+          "word": "7A",
+          "guess": "MINT"
+        },
+        {
+          "word": "2D",
+          "guess": "CRICCH"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "CINEMA"
+        },
+        {
+          "word": "7A",
+          "guess": "MINT"
+        },
+        {
+          "word": "3A",
+          "guess": "SIRENS"
+        },
+        {
+          "word": "2A",
+          "guess": "REDWOOD"
+        },
+        {
+          "word": "2D",
+          "guess": "CRITIC"
+        },
+        {
+          "word": "6A",
+          "guess": "RYAN"
+        },
+        {
+          "word": "1D",
+          "guess": "WAVE"
+        },
+        {
+          "word": "4D",
+          "guess": "SHMAN"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "SIRENS"
+        },
+        {
+          "word": "7A",
+          "guess": "MINT"
+        },
+        {
+          "word": "6A",
+          "guess": "BRIX"
+        },
+        {
+          "word": "1D",
+          "guess": "WAVE"
+        },
+        {
+          "word": "4D",
+          "guess": "SPAWN"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": "AMAZO"
+        },
+        {
+          "word": "5A",
+          "guess": "CINEMA"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    }
+  ]
+}

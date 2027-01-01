@@ -1,0 +1,1612 @@
+[
+  {
+    "round_number": 1,
+    "news_date": "2026-12-20",
+    "puzzle_id": "round-1",
+    "policy_version_used": 0,
+    "next_policy_version": 1,
+    "player_fingerprint": {
+      "system_prompt_hash": "cb68e2bfc1e4b439",
+      "user_template_hash": "3ddc0bdb677e6608",
+      "model": "gemini-2.5-flash",
+      "temperature": "0.0000",
+      "max_output_tokens": "1024",
+      "digest_limit": "24",
+      "body_char_limit": "1200",
+      "player_source_hash": "85cff9378f7cf5ad",
+      "tools_enabled": "false",
+      "memory": "stateless"
+    },
+    "diagnosis": {
+      "puzzle_id": "round-1",
+      "news_date": "2026-12-20",
+      "policy_version": 0,
+      "band_loss_total": 8.0,
+      "midpoint_penalty": 0.475,
+      "total_loss": 8.475,
+      "gave_up_count": 3,
+      "all_in_target_band": false,
+      "persona_metrics": [
+        {
+          "persona": "sports_fan",
+          "words_solved": 3,
+          "in_topic_solved": 1,
+          "in_topic_total": 2,
+          "out_of_topic_solved": 2,
+          "out_of_topic_total": 6,
+          "attempts_count": 9,
+          "empty_guesses": 1,
+          "wrong_guesses": 5,
+          "max_miss_streak": 3,
+          "miss_limit": 3,
+          "gave_up": true,
+          "band_loss": 2.0,
+          "distance_to_midpoint": 2.5
+        },
+        {
+          "persona": "entertainment_fan",
+          "words_solved": 0,
+          "in_topic_solved": 0,
+          "in_topic_total": 2,
+          "out_of_topic_solved": 0,
+          "out_of_topic_total": 6,
+          "attempts_count": 4,
+          "empty_guesses": 3,
+          "wrong_guesses": 1,
+          "max_miss_streak": 4,
+          "miss_limit": 4,
+          "gave_up": true,
+          "band_loss": 5.0,
+          "distance_to_midpoint": 5.5
+        },
+        {
+          "persona": "current_affairs_fan",
+          "words_solved": 4,
+          "in_topic_solved": 0,
+          "in_topic_total": 2,
+          "out_of_topic_solved": 4,
+          "out_of_topic_total": 6,
+          "attempts_count": 12,
+          "empty_guesses": 3,
+          "wrong_guesses": 5,
+          "max_miss_streak": 6,
+          "miss_limit": 6,
+          "gave_up": true,
+          "band_loss": 1.0,
+          "distance_to_midpoint": 1.5
+        }
+      ],
+      "word_metrics": [
+        {
+          "word_id": "1A",
+          "topic": "entertainment",
+          "answer_length": 6,
+          "clue_style": "deep_detail",
+          "answer_in_headline": false,
+          "crossings_count": 1,
+          "difficulty_target": 0.5,
+          "personas_solved": [
+            "sports_fan",
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 2,
+          "solved_with_crossing_revealed": {
+            "sports_fan": false,
+            "current_affairs_fan": false
+          },
+          "failed_by": [
+            "entertainment_fan"
+          ]
+        },
+        {
+          "word_id": "2D",
+          "topic": "other",
+          "answer_length": 8,
+          "clue_style": "deep_detail",
+          "answer_in_headline": false,
+          "crossings_count": 3,
+          "difficulty_target": 0.5,
+          "personas_solved": [
+            "sports_fan",
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 2,
+          "solved_with_crossing_revealed": {
+            "sports_fan": true,
+            "current_affairs_fan": true
+          },
+          "failed_by": [
+            "entertainment_fan"
+          ]
+        },
+        {
+          "word_id": "3A",
+          "topic": "sports",
+          "answer_length": 7,
+          "clue_style": "deep_detail",
+          "answer_in_headline": false,
+          "crossings_count": 2,
+          "difficulty_target": 0.5,
+          "personas_solved": [
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 1,
+          "solved_with_crossing_revealed": {
+            "current_affairs_fan": true
+          },
+          "failed_by": [
+            "sports_fan",
+            "entertainment_fan"
+          ]
+        },
+        {
+          "word_id": "4D",
+          "topic": "entertainment",
+          "answer_length": 5,
+          "clue_style": "deep_detail",
+          "answer_in_headline": false,
+          "crossings_count": 2,
+          "difficulty_target": 0.5,
+          "personas_solved": [
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 1,
+          "solved_with_crossing_revealed": {
+            "current_affairs_fan": true
+          },
+          "failed_by": [
+            "sports_fan",
+            "entertainment_fan"
+          ]
+        },
+        {
+          "word_id": "5D",
+          "topic": "current_affairs",
+          "answer_length": 6,
+          "clue_style": "paraphrase_indirect",
+          "answer_in_headline": false,
+          "crossings_count": 1,
+          "difficulty_target": 0.5,
+          "personas_solved": [],
+          "solved_by_count": 0,
+          "solved_with_crossing_revealed": {},
+          "failed_by": [
+            "sports_fan",
+            "entertainment_fan",
+            "current_affairs_fan"
+          ]
+        },
+        {
+          "word_id": "6A",
+          "topic": "current_affairs",
+          "answer_length": 7,
+          "clue_style": "paraphrase_indirect",
+          "answer_in_headline": false,
+          "crossings_count": 3,
+          "difficulty_target": 0.5,
+          "personas_solved": [],
+          "solved_by_count": 0,
+          "solved_with_crossing_revealed": {},
+          "failed_by": [
+            "sports_fan",
+            "entertainment_fan",
+            "current_affairs_fan"
+          ]
+        },
+        {
+          "word_id": "7D",
+          "topic": "sports",
+          "answer_length": 5,
+          "clue_style": "definition",
+          "answer_in_headline": false,
+          "crossings_count": 2,
+          "difficulty_target": 0.5,
+          "personas_solved": [
+            "sports_fan"
+          ],
+          "solved_by_count": 1,
+          "solved_with_crossing_revealed": {
+            "sports_fan": false
+          },
+          "failed_by": [
+            "entertainment_fan",
+            "current_affairs_fan"
+          ]
+        },
+        {
+          "word_id": "8A",
+          "topic": "other",
+          "answer_length": 5,
+          "clue_style": "headline_hook",
+          "answer_in_headline": false,
+          "crossings_count": 2,
+          "difficulty_target": 0.5,
+          "personas_solved": [],
+          "solved_by_count": 0,
+          "solved_with_crossing_revealed": {},
+          "failed_by": [
+            "sports_fan",
+            "entertainment_fan",
+            "current_affairs_fan"
+          ]
+        }
+      ],
+      "flags": [
+        "sports_fan_below_band:3",
+        "sports_fan_gave_up_diagnostic",
+        "entertainment_fan_below_band:0",
+        "entertainment_fan_gave_up_diagnostic",
+        "current_affairs_fan_below_band:4",
+        "current_affairs_fan_gave_up_diagnostic",
+        "all_failed_words:5D,6A,8A",
+        "hard_hub_words:3A,4D,6A,7D,8A"
+      ]
+    },
+    "reflection": {
+      "diagnosis": [
+        {
+          "persona": "sports_fan",
+          "observation": "Solved only 3 words, falling below the target band of 5 to 6 words.",
+          "evidence": "sports_fan solved 3 words out of 8 with a band loss of 2.0.",
+          "recommendation": "Lower the difficulty for sports-related entries and adjust clue styles to include more direct definitions."
+        },
+        {
+          "persona": "entertainment_fan",
+          "observation": "Solved 0 words, severely underperforming the target band.",
+          "evidence": "entertainment_fan solved 0 words with a band loss of 5.0 and gave up after 4 attempts.",
+          "recommendation": "Significantly decrease difficulty for entertainment items and increase accessible hub preference."
+        },
+        {
+          "persona": "current_affairs_fan",
+          "observation": "Solved 4 words, just below the lower threshold of the 5 to 6 target band.",
+          "evidence": "current_affairs_fan solved 4 words with a band loss of 1.0.",
+          "recommendation": "Slightly reduce current affairs difficulty to help push solve counts into the 5-6 range."
+        },
+        {
+          "persona": "all",
+          "observation": "Words 5D, 6A, and 8A failed across all personas due to overly obscure deep detail and paraphrase clues.",
+          "evidence": "0 out of 3 personas solved words 5D, 6A, and 8A.",
+          "recommendation": "Reduce weights for deep_detail and paraphrase_indirect clue styles in favor of definition and headline_hook styles."
+        }
+      ],
+      "policy_deltas": {
+        "topic_target_deltas": {
+          "sports": 0,
+          "entertainment": 0,
+          "current_affairs": 0,
+          "other": 0
+        },
+        "difficulty_deltas": {
+          "sports": -0.1,
+          "entertainment": -0.2,
+          "current_affairs": -0.1,
+          "other": -0.1
+        },
+        "clue_style_weight_deltas": {
+          "headline_hook": 0.05,
+          "definition": 0.1,
+          "deep_detail": -0.1,
+          "paraphrase_indirect": -0.05,
+          "wordplay_light": 0.0
+        },
+        "answer_in_headline_policy": "allow",
+        "prefer_accessible_hubs": true,
+        "min_intersections_delta": 0
+      },
+      "new_guidelines": [
+        "Prioritise clearer definitions and headline hooks over obscure deep detail or paraphrase clues to improve baseline solve rates.",
+        "Ensure entertainment and sports target words use more accessible entry points to prevent zero-solve bottlenecks."
+      ],
+      "retired_guidelines": [],
+      "rationale": "All three personas fell short of the 5-6 word target band in round 1, with entertainment_fan failing completely at 0 solves and multiple words completely unsolved. Decreasing difficulty across topics, weighting definition and headline_hook styles higher, and enabling accessible hub preferences will balance the puzzle difficulty for future rounds."
+    },
+    "applied_changes": {
+      "difficulty_by_topic": {
+        "sports": "0.5 -> 0.4",
+        "entertainment": "0.5 -> 0.3",
+        "current_affairs": "0.5 -> 0.4",
+        "other": "0.5 -> 0.4"
+      },
+      "clue_style_weights": {
+        "headline_hook": 0.3,
+        "definition": 0.35,
+        "deep_detail": 0.1,
+        "paraphrase_indirect": 0.15,
+        "wordplay_light": 0.1
+      },
+      "prefer_accessible_hubs": "False -> True",
+      "new_guidelines": [
+        "Prioritise clearer definitions and headline hooks over obscure deep detail or paraphrase clues to improve baseline solve rates.",
+        "Ensure entertainment and sports target words use more accessible entry points to prevent zero-solve bottlenecks."
+      ]
+    },
+    "rolled_back_to_best": false
+  },
+  {
+    "round_number": 2,
+    "news_date": "2026-12-21",
+    "puzzle_id": "round-2",
+    "policy_version_used": 1,
+    "next_policy_version": 2,
+    "player_fingerprint": {
+      "system_prompt_hash": "cb68e2bfc1e4b439",
+      "user_template_hash": "3ddc0bdb677e6608",
+      "model": "gemini-2.5-flash",
+      "temperature": "0.0000",
+      "max_output_tokens": "1024",
+      "digest_limit": "24",
+      "body_char_limit": "1200",
+      "player_source_hash": "85cff9378f7cf5ad",
+      "tools_enabled": "false",
+      "memory": "stateless"
+    },
+    "diagnosis": {
+      "puzzle_id": "round-2",
+      "news_date": "2026-12-21",
+      "policy_version": 1,
+      "band_loss_total": 3.0,
+      "midpoint_penalty": 0.225,
+      "total_loss": 3.225,
+      "gave_up_count": 3,
+      "all_in_target_band": false,
+      "persona_metrics": [
+        {
+          "persona": "sports_fan",
+          "words_solved": 4,
+          "in_topic_solved": 1,
+          "in_topic_total": 2,
+          "out_of_topic_solved": 3,
+          "out_of_topic_total": 6,
+          "attempts_count": 8,
+          "empty_guesses": 1,
+          "wrong_guesses": 3,
+          "max_miss_streak": 3,
+          "miss_limit": 3,
+          "gave_up": true,
+          "band_loss": 1.0,
+          "distance_to_midpoint": 1.5
+        },
+        {
+          "persona": "entertainment_fan",
+          "words_solved": 3,
+          "in_topic_solved": 1,
+          "in_topic_total": 2,
+          "out_of_topic_solved": 2,
+          "out_of_topic_total": 6,
+          "attempts_count": 8,
+          "empty_guesses": 2,
+          "wrong_guesses": 3,
+          "max_miss_streak": 4,
+          "miss_limit": 4,
+          "gave_up": true,
+          "band_loss": 2.0,
+          "distance_to_midpoint": 2.5
+        },
+        {
+          "persona": "current_affairs_fan",
+          "words_solved": 5,
+          "in_topic_solved": 1,
+          "in_topic_total": 2,
+          "out_of_topic_solved": 4,
+          "out_of_topic_total": 6,
+          "attempts_count": 14,
+          "empty_guesses": 6,
+          "wrong_guesses": 3,
+          "max_miss_streak": 6,
+          "miss_limit": 6,
+          "gave_up": true,
+          "band_loss": 0.0,
+          "distance_to_midpoint": 0.5
+        }
+      ],
+      "word_metrics": [
+        {
+          "word_id": "1D",
+          "topic": "current_affairs",
+          "answer_length": 6,
+          "clue_style": "deep_detail",
+          "answer_in_headline": false,
+          "crossings_count": 1,
+          "difficulty_target": 0.4,
+          "personas_solved": [
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 1,
+          "solved_with_crossing_revealed": {
+            "current_affairs_fan": false
+          },
+          "failed_by": [
+            "sports_fan",
+            "entertainment_fan"
+          ]
+        },
+        {
+          "word_id": "2D",
+          "topic": "current_affairs",
+          "answer_length": 8,
+          "clue_style": "paraphrase_indirect",
+          "answer_in_headline": false,
+          "crossings_count": 1,
+          "difficulty_target": 0.4,
+          "personas_solved": [],
+          "solved_by_count": 0,
+          "solved_with_crossing_revealed": {},
+          "failed_by": [
+            "sports_fan",
+            "entertainment_fan",
+            "current_affairs_fan"
+          ]
+        },
+        {
+          "word_id": "3D",
+          "topic": "other",
+          "answer_length": 8,
+          "clue_style": "definition",
+          "answer_in_headline": false,
+          "crossings_count": 3,
+          "difficulty_target": 0.4,
+          "personas_solved": [
+            "sports_fan",
+            "entertainment_fan",
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 3,
+          "solved_with_crossing_revealed": {
+            "sports_fan": true,
+            "entertainment_fan": false,
+            "current_affairs_fan": false
+          },
+          "failed_by": []
+        },
+        {
+          "word_id": "4D",
+          "topic": "other",
+          "answer_length": 6,
+          "clue_style": "headline_hook",
+          "answer_in_headline": true,
+          "crossings_count": 1,
+          "difficulty_target": 0.4,
+          "personas_solved": [],
+          "solved_by_count": 0,
+          "solved_with_crossing_revealed": {},
+          "failed_by": [
+            "sports_fan",
+            "entertainment_fan",
+            "current_affairs_fan"
+          ]
+        },
+        {
+          "word_id": "5A",
+          "topic": "sports",
+          "answer_length": 7,
+          "clue_style": "headline_hook",
+          "answer_in_headline": true,
+          "crossings_count": 3,
+          "difficulty_target": 0.4,
+          "personas_solved": [
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 1,
+          "solved_with_crossing_revealed": {
+            "current_affairs_fan": true
+          },
+          "failed_by": [
+            "sports_fan",
+            "entertainment_fan"
+          ]
+        },
+        {
+          "word_id": "6A",
+          "topic": "entertainment",
+          "answer_length": 5,
+          "clue_style": "definition",
+          "answer_in_headline": true,
+          "crossings_count": 2,
+          "difficulty_target": 0.3,
+          "personas_solved": [
+            "sports_fan"
+          ],
+          "solved_by_count": 1,
+          "solved_with_crossing_revealed": {
+            "sports_fan": true
+          },
+          "failed_by": [
+            "entertainment_fan",
+            "current_affairs_fan"
+          ]
+        },
+        {
+          "word_id": "7D",
+          "topic": "sports",
+          "answer_length": 3,
+          "clue_style": "definition",
+          "answer_in_headline": false,
+          "crossings_count": 1,
+          "difficulty_target": 0.4,
+          "personas_solved": [
+            "sports_fan",
+            "entertainment_fan",
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 3,
+          "solved_with_crossing_revealed": {
+            "sports_fan": false,
+            "entertainment_fan": false,
+            "current_affairs_fan": false
+          },
+          "failed_by": []
+        },
+        {
+          "word_id": "8A",
+          "topic": "entertainment",
+          "answer_length": 6,
+          "clue_style": "definition",
+          "answer_in_headline": false,
+          "crossings_count": 2,
+          "difficulty_target": 0.3,
+          "personas_solved": [
+            "sports_fan",
+            "entertainment_fan",
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 3,
+          "solved_with_crossing_revealed": {
+            "sports_fan": true,
+            "entertainment_fan": true,
+            "current_affairs_fan": true
+          },
+          "failed_by": []
+        }
+      ],
+      "flags": [
+        "sports_fan_below_band:4",
+        "sports_fan_gave_up_diagnostic",
+        "entertainment_fan_below_band:3",
+        "entertainment_fan_gave_up_diagnostic",
+        "current_affairs_fan_gave_up_diagnostic",
+        "all_failed_words:2D,4D",
+        "hard_hub_words:5A,6A"
+      ]
+    },
+    "reflection": {
+      "diagnosis": [
+        {
+          "persona": "sports_fan",
+          "observation": "Sports fan solved 4 words, falling just below the target band of 5 to 6 words.",
+          "evidence": "sports_fan words_solved = 4, band_loss = 1.0",
+          "recommendation": "Lower sports difficulty slightly and increase intersection requirements to boost solve counts."
+        },
+        {
+          "persona": "entertainment_fan",
+          "observation": "Entertainment fan solved only 3 words, falling short of the target band.",
+          "evidence": "entertainment_fan words_solved = 3, band_loss = 2.0",
+          "recommendation": "Reduce entertainment difficulty further and emphasize definition clue styles."
+        },
+        {
+          "persona": "current_affairs_fan",
+          "observation": "Current affairs fan achieved 5 solves, successfully hitting the target band.",
+          "evidence": "current_affairs_fan words_solved = 5, band_loss = 0.0",
+          "recommendation": "Maintain current affairs settings while optimizing grid connectivity."
+        },
+        {
+          "persona": "all",
+          "observation": "Words 2D (paraphrase_indirect) and 4D (headline_hook) were completely failed by all personas.",
+          "evidence": "solved_by_count for 2D = 0, 4D = 0",
+          "recommendation": "Avoid complex paraphrase clues and ensure headline hooks do not obscure the answer."
+        }
+      ],
+      "policy_deltas": {
+        "topic_target_deltas": {
+          "sports": 0,
+          "entertainment": 0,
+          "current_affairs": 0,
+          "other": 0
+        },
+        "difficulty_deltas": {
+          "sports": -0.05,
+          "entertainment": -0.05,
+          "current_affairs": 0.0,
+          "other": -0.05
+        },
+        "clue_style_weight_deltas": {
+          "headline_hook": -0.05,
+          "definition": 0.05,
+          "deep_detail": 0.0,
+          "paraphrase_indirect": 0.0,
+          "wordplay_light": 0.0
+        },
+        "answer_in_headline_policy": "avoid",
+        "prefer_accessible_hubs": null,
+        "min_intersections_delta": 1
+      },
+      "new_guidelines": [
+        "Avoid answer_in_headline traps that lead to complete failure across all personas.",
+        "Increase grid intersection minimums to provide more crossing letter assists for difficult clues."
+      ],
+      "retired_guidelines": [],
+      "rationale": "Persona solve counts improved overall compared to previous rounds, but entertainment and sports fans still sit slightly below the 5-6 target band. Words 2D and 4D suffered 100% failure rates due to misleading headline hooks and indirect paraphrasing. Decreasing difficulty for sports and entertainment, increasing definition weight, avoiding answer-in-headline traps, and tightening grid intersections will stabilize solve rates."
+    },
+    "applied_changes": {
+      "difficulty_by_topic": {
+        "sports": "0.4 -> 0.35",
+        "entertainment": "0.3 -> 0.25",
+        "other": "0.4 -> 0.35"
+      },
+      "clue_style_weights": {
+        "headline_hook": 0.25,
+        "definition": 0.4,
+        "deep_detail": 0.1,
+        "paraphrase_indirect": 0.15,
+        "wordplay_light": 0.1
+      },
+      "answer_in_headline_policy": "allow -> avoid",
+      "min_intersections": "7 -> 8",
+      "new_guidelines": [
+        "Avoid answer_in_headline traps that lead to complete failure across all personas.",
+        "Increase grid intersection minimums to provide more crossing letter assists for difficult clues."
+      ]
+    },
+    "rolled_back_to_best": false
+  },
+  {
+    "round_number": 3,
+    "news_date": "2026-12-22",
+    "puzzle_id": "round-3",
+    "policy_version_used": 2,
+    "next_policy_version": 3,
+    "player_fingerprint": {
+      "system_prompt_hash": "cb68e2bfc1e4b439",
+      "user_template_hash": "3ddc0bdb677e6608",
+      "model": "gemini-2.5-flash",
+      "temperature": "0.0000",
+      "max_output_tokens": "1024",
+      "digest_limit": "24",
+      "body_char_limit": "1200",
+      "player_source_hash": "85cff9378f7cf5ad",
+      "tools_enabled": "false",
+      "memory": "stateless"
+    },
+    "diagnosis": {
+      "puzzle_id": "round-3",
+      "news_date": "2026-12-22",
+      "policy_version": 2,
+      "band_loss_total": 1.0,
+      "midpoint_penalty": 0.125,
+      "total_loss": 1.125,
+      "gave_up_count": 2,
+      "all_in_target_band": false,
+      "persona_metrics": [
+        {
+          "persona": "sports_fan",
+          "words_solved": 6,
+          "in_topic_solved": 2,
+          "in_topic_total": 2,
+          "out_of_topic_solved": 4,
+          "out_of_topic_total": 6,
+          "attempts_count": 10,
+          "empty_guesses": 3,
+          "wrong_guesses": 1,
+          "max_miss_streak": 3,
+          "miss_limit": 3,
+          "gave_up": true,
+          "band_loss": 0.0,
+          "distance_to_midpoint": 0.5
+        },
+        {
+          "persona": "entertainment_fan",
+          "words_solved": 5,
+          "in_topic_solved": 0,
+          "in_topic_total": 2,
+          "out_of_topic_solved": 5,
+          "out_of_topic_total": 6,
+          "attempts_count": 12,
+          "empty_guesses": 6,
+          "wrong_guesses": 1,
+          "max_miss_streak": 4,
+          "miss_limit": 4,
+          "gave_up": true,
+          "band_loss": 0.0,
+          "distance_to_midpoint": 0.5
+        },
+        {
+          "persona": "current_affairs_fan",
+          "words_solved": 7,
+          "in_topic_solved": 2,
+          "in_topic_total": 2,
+          "out_of_topic_solved": 5,
+          "out_of_topic_total": 6,
+          "attempts_count": 14,
+          "empty_guesses": 1,
+          "wrong_guesses": 6,
+          "max_miss_streak": 4,
+          "miss_limit": 6,
+          "gave_up": false,
+          "band_loss": 1.0,
+          "distance_to_midpoint": 1.5
+        }
+      ],
+      "word_metrics": [
+        {
+          "word_id": "1A",
+          "topic": "entertainment",
+          "answer_length": 6,
+          "clue_style": "definition",
+          "answer_in_headline": false,
+          "crossings_count": 1,
+          "difficulty_target": 0.25,
+          "personas_solved": [
+            "sports_fan",
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 2,
+          "solved_with_crossing_revealed": {
+            "sports_fan": true,
+            "current_affairs_fan": false
+          },
+          "failed_by": [
+            "entertainment_fan"
+          ]
+        },
+        {
+          "word_id": "1D",
+          "topic": "current_affairs",
+          "answer_length": 8,
+          "clue_style": "headline_hook",
+          "answer_in_headline": true,
+          "crossings_count": 3,
+          "difficulty_target": 0.4,
+          "personas_solved": [
+            "sports_fan",
+            "entertainment_fan",
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 3,
+          "solved_with_crossing_revealed": {
+            "sports_fan": true,
+            "entertainment_fan": false,
+            "current_affairs_fan": true
+          },
+          "failed_by": []
+        },
+        {
+          "word_id": "2D",
+          "topic": "current_affairs",
+          "answer_length": 6,
+          "clue_style": "definition",
+          "answer_in_headline": false,
+          "crossings_count": 2,
+          "difficulty_target": 0.4,
+          "personas_solved": [
+            "entertainment_fan",
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 2,
+          "solved_with_crossing_revealed": {
+            "entertainment_fan": true,
+            "current_affairs_fan": true
+          },
+          "failed_by": [
+            "sports_fan"
+          ]
+        },
+        {
+          "word_id": "3A",
+          "topic": "sports",
+          "answer_length": 8,
+          "clue_style": "headline_hook",
+          "answer_in_headline": false,
+          "crossings_count": 2,
+          "difficulty_target": 0.35,
+          "personas_solved": [
+            "sports_fan",
+            "entertainment_fan",
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 3,
+          "solved_with_crossing_revealed": {
+            "sports_fan": false,
+            "entertainment_fan": true,
+            "current_affairs_fan": false
+          },
+          "failed_by": []
+        },
+        {
+          "word_id": "4A",
+          "topic": "other",
+          "answer_length": 6,
+          "clue_style": "paraphrase_indirect",
+          "answer_in_headline": false,
+          "crossings_count": 2,
+          "difficulty_target": 0.35,
+          "personas_solved": [
+            "sports_fan",
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 2,
+          "solved_with_crossing_revealed": {
+            "sports_fan": true,
+            "current_affairs_fan": true
+          },
+          "failed_by": [
+            "entertainment_fan"
+          ]
+        },
+        {
+          "word_id": "5D",
+          "topic": "sports",
+          "answer_length": 5,
+          "clue_style": "definition",
+          "answer_in_headline": true,
+          "crossings_count": 3,
+          "difficulty_target": 0.35,
+          "personas_solved": [
+            "sports_fan",
+            "entertainment_fan",
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 3,
+          "solved_with_crossing_revealed": {
+            "sports_fan": false,
+            "entertainment_fan": true,
+            "current_affairs_fan": false
+          },
+          "failed_by": []
+        },
+        {
+          "word_id": "6A",
+          "topic": "entertainment",
+          "answer_length": 6,
+          "clue_style": "deep_detail",
+          "answer_in_headline": false,
+          "crossings_count": 2,
+          "difficulty_target": 0.25,
+          "personas_solved": [],
+          "solved_by_count": 0,
+          "solved_with_crossing_revealed": {},
+          "failed_by": [
+            "sports_fan",
+            "entertainment_fan",
+            "current_affairs_fan"
+          ]
+        },
+        {
+          "word_id": "7A",
+          "topic": "other",
+          "answer_length": 5,
+          "clue_style": "paraphrase_indirect",
+          "answer_in_headline": false,
+          "crossings_count": 1,
+          "difficulty_target": 0.35,
+          "personas_solved": [
+            "sports_fan",
+            "entertainment_fan",
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 3,
+          "solved_with_crossing_revealed": {
+            "sports_fan": true,
+            "entertainment_fan": false,
+            "current_affairs_fan": true
+          },
+          "failed_by": []
+        }
+      ],
+      "flags": [
+        "sports_fan_gave_up_diagnostic",
+        "entertainment_fan_gave_up_diagnostic",
+        "current_affairs_fan_above_band:7",
+        "all_failed_words:6A",
+        "all_solved_headline_words:1D,5D",
+        "hard_hub_words:6A"
+      ]
+    },
+    "reflection": {
+      "diagnosis": [
+        {
+          "persona": "sports_fan",
+          "observation": "Sports fan solved 6 words, landing precisely on the target band upper limit.",
+          "evidence": "sports_fan solved 6 out of 8 words with 10 attempts and gave_up_count diagnostic triggered.",
+          "recommendation": "Maintain current sports difficulty and topic targets."
+        },
+        {
+          "persona": "entertainment_fan",
+          "observation": "Entertainment fan solved 5 words, landing within the target band [5, 6].",
+          "evidence": "entertainment_fan solved 5 out of 8 words with 12 attempts and gave_up_count diagnostic triggered.",
+          "recommendation": "Keep entertainment difficulty level stable as performance is now inside the target range."
+        },
+        {
+          "persona": "current_affairs_fan",
+          "observation": "Current affairs fan solved 7 words, which is above the target band of 5 to 6 words.",
+          "evidence": "current_affairs_fan solved 7 words, generating a band_loss of 1.0.",
+          "recommendation": "Slightly increase current affairs difficulty to bring solve count down to the target band."
+        },
+        {
+          "persona": "all",
+          "observation": "Word 6A (entertainment, deep_detail) completely failed with 0 solves across all personas.",
+          "evidence": "Word 6A failed_by: sports_fan, entertainment_fan, current_affairs_fan with 0 solved_by_count.",
+          "recommendation": "De-emphasize deep_detail clue styles and replace them with clearer definitions or headline hooks."
+        }
+      ],
+      "policy_deltas": {
+        "topic_target_deltas": {
+          "sports": 0,
+          "entertainment": 0,
+          "current_affairs": 0,
+          "other": 0
+        },
+        "difficulty_deltas": {
+          "sports": 0.0,
+          "entertainment": 0.0,
+          "current_affairs": 0.05,
+          "other": 0.0
+        },
+        "clue_style_weight_deltas": {
+          "headline_hook": 0.05,
+          "definition": 0.0,
+          "deep_detail": -0.05,
+          "paraphrase_indirect": 0.0,
+          "wordplay_light": 0.0
+        },
+        "answer_in_headline_policy": "avoid",
+        "prefer_accessible_hubs": true,
+        "min_intersections_delta": 0
+      },
+      "new_guidelines": [
+        "Eliminate deep detail clue styles for low-difficulty targets to prevent zero-solve universal bottlenecks like word 6A."
+      ],
+      "retired_guidelines": [],
+      "rationale": "Sports fan (6) and entertainment fan (5) reached the target band, while current affairs fan slightly exceeded it at 7 words solved. Word 6A failed universally due to an obscure deep detail clue style. Raising current affairs difficulty slightly and shifting weight away from deep_detail toward headline_hook will balance all personas into the 5-6 solve band."
+    },
+    "applied_changes": {
+      "difficulty_by_topic": {
+        "current_affairs": "0.4 -> 0.45"
+      },
+      "clue_style_weights": {
+        "headline_hook": 0.3,
+        "definition": 0.4,
+        "deep_detail": 0.05,
+        "paraphrase_indirect": 0.15,
+        "wordplay_light": 0.1
+      },
+      "new_guidelines": [
+        "Eliminate deep detail clue styles for low-difficulty targets to prevent zero-solve universal bottlenecks like word 6A."
+      ]
+    },
+    "rolled_back_to_best": false
+  },
+  {
+    "round_number": 4,
+    "news_date": "2026-12-23",
+    "puzzle_id": "round-4",
+    "policy_version_used": 3,
+    "next_policy_version": 4,
+    "player_fingerprint": {
+      "system_prompt_hash": "cb68e2bfc1e4b439",
+      "user_template_hash": "3ddc0bdb677e6608",
+      "model": "gemini-2.5-flash",
+      "temperature": "0.0000",
+      "max_output_tokens": "1024",
+      "digest_limit": "24",
+      "body_char_limit": "1200",
+      "player_source_hash": "85cff9378f7cf5ad",
+      "tools_enabled": "false",
+      "memory": "stateless"
+    },
+    "diagnosis": {
+      "puzzle_id": "round-4",
+      "news_date": "2026-12-23",
+      "policy_version": 3,
+      "band_loss_total": 2.0,
+      "midpoint_penalty": 0.175,
+      "total_loss": 2.175,
+      "gave_up_count": 3,
+      "all_in_target_band": false,
+      "persona_metrics": [
+        {
+          "persona": "sports_fan",
+          "words_solved": 4,
+          "in_topic_solved": 1,
+          "in_topic_total": 2,
+          "out_of_topic_solved": 3,
+          "out_of_topic_total": 6,
+          "attempts_count": 8,
+          "empty_guesses": 1,
+          "wrong_guesses": 3,
+          "max_miss_streak": 3,
+          "miss_limit": 3,
+          "gave_up": true,
+          "band_loss": 1.0,
+          "distance_to_midpoint": 1.5
+        },
+        {
+          "persona": "entertainment_fan",
+          "words_solved": 4,
+          "in_topic_solved": 1,
+          "in_topic_total": 2,
+          "out_of_topic_solved": 3,
+          "out_of_topic_total": 6,
+          "attempts_count": 9,
+          "empty_guesses": 1,
+          "wrong_guesses": 4,
+          "max_miss_streak": 4,
+          "miss_limit": 4,
+          "gave_up": true,
+          "band_loss": 1.0,
+          "distance_to_midpoint": 1.5
+        },
+        {
+          "persona": "current_affairs_fan",
+          "words_solved": 6,
+          "in_topic_solved": 2,
+          "in_topic_total": 2,
+          "out_of_topic_solved": 4,
+          "out_of_topic_total": 6,
+          "attempts_count": 13,
+          "empty_guesses": 3,
+          "wrong_guesses": 4,
+          "max_miss_streak": 6,
+          "miss_limit": 6,
+          "gave_up": true,
+          "band_loss": 0.0,
+          "distance_to_midpoint": 0.5
+        }
+      ],
+      "word_metrics": [
+        {
+          "word_id": "1D",
+          "topic": "other",
+          "answer_length": 4,
+          "clue_style": "definition",
+          "answer_in_headline": false,
+          "crossings_count": 1,
+          "difficulty_target": 0.35,
+          "personas_solved": [
+            "sports_fan",
+            "entertainment_fan",
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 3,
+          "solved_with_crossing_revealed": {
+            "sports_fan": true,
+            "entertainment_fan": false,
+            "current_affairs_fan": true
+          },
+          "failed_by": []
+        },
+        {
+          "word_id": "2D",
+          "topic": "current_affairs",
+          "answer_length": 8,
+          "clue_style": "headline_hook",
+          "answer_in_headline": true,
+          "crossings_count": 3,
+          "difficulty_target": 0.45,
+          "personas_solved": [
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 1,
+          "solved_with_crossing_revealed": {
+            "current_affairs_fan": true
+          },
+          "failed_by": [
+            "sports_fan",
+            "entertainment_fan"
+          ]
+        },
+        {
+          "word_id": "3D",
+          "topic": "entertainment",
+          "answer_length": 7,
+          "clue_style": "headline_hook",
+          "answer_in_headline": true,
+          "crossings_count": 2,
+          "difficulty_target": 0.25,
+          "personas_solved": [
+            "sports_fan",
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 2,
+          "solved_with_crossing_revealed": {
+            "sports_fan": true,
+            "current_affairs_fan": true
+          },
+          "failed_by": [
+            "entertainment_fan"
+          ]
+        },
+        {
+          "word_id": "4A",
+          "topic": "sports",
+          "answer_length": 8,
+          "clue_style": "definition",
+          "answer_in_headline": false,
+          "crossings_count": 3,
+          "difficulty_target": 0.35,
+          "personas_solved": [
+            "sports_fan",
+            "entertainment_fan",
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 3,
+          "solved_with_crossing_revealed": {
+            "sports_fan": false,
+            "entertainment_fan": true,
+            "current_affairs_fan": false
+          },
+          "failed_by": []
+        },
+        {
+          "word_id": "5D",
+          "topic": "sports",
+          "answer_length": 6,
+          "clue_style": "headline_hook",
+          "answer_in_headline": true,
+          "crossings_count": 2,
+          "difficulty_target": 0.35,
+          "personas_solved": [
+            "entertainment_fan"
+          ],
+          "solved_by_count": 1,
+          "solved_with_crossing_revealed": {
+            "entertainment_fan": false
+          },
+          "failed_by": [
+            "sports_fan",
+            "current_affairs_fan"
+          ]
+        },
+        {
+          "word_id": "6A",
+          "topic": "other",
+          "answer_length": 3,
+          "clue_style": "definition",
+          "answer_in_headline": false,
+          "crossings_count": 1,
+          "difficulty_target": 0.35,
+          "personas_solved": [],
+          "solved_by_count": 0,
+          "solved_with_crossing_revealed": {},
+          "failed_by": [
+            "sports_fan",
+            "entertainment_fan",
+            "current_affairs_fan"
+          ]
+        },
+        {
+          "word_id": "7A",
+          "topic": "entertainment",
+          "answer_length": 5,
+          "clue_style": "definition",
+          "answer_in_headline": false,
+          "crossings_count": 2,
+          "difficulty_target": 0.25,
+          "personas_solved": [
+            "sports_fan",
+            "entertainment_fan",
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 3,
+          "solved_with_crossing_revealed": {
+            "sports_fan": true,
+            "entertainment_fan": false,
+            "current_affairs_fan": true
+          },
+          "failed_by": []
+        },
+        {
+          "word_id": "8A",
+          "topic": "current_affairs",
+          "answer_length": 6,
+          "clue_style": "paraphrase_indirect",
+          "answer_in_headline": false,
+          "crossings_count": 2,
+          "difficulty_target": 0.45,
+          "personas_solved": [
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 1,
+          "solved_with_crossing_revealed": {
+            "current_affairs_fan": true
+          },
+          "failed_by": [
+            "sports_fan",
+            "entertainment_fan"
+          ]
+        }
+      ],
+      "flags": [
+        "sports_fan_below_band:4",
+        "sports_fan_gave_up_diagnostic",
+        "entertainment_fan_below_band:4",
+        "entertainment_fan_gave_up_diagnostic",
+        "current_affairs_fan_gave_up_diagnostic",
+        "all_failed_words:6A",
+        "hard_hub_words:2D,5D,8A"
+      ]
+    },
+    "reflection": {
+      "diagnosis": [
+        {
+          "persona": "sports_fan",
+          "observation": "Sports fan solved only 4 words, falling below the target band [5, 6].",
+          "evidence": "sports_fan.words_solved = 4, with 8 attempts and gave_up = true.",
+          "recommendation": "Decrease difficulty for sports and ensure better crossing letter support on sports targets."
+        },
+        {
+          "persona": "entertainment_fan",
+          "observation": "Entertainment fan solved only 4 words, dropping below the target band [5, 6].",
+          "evidence": "entertainment_fan.words_solved = 4, with 9 attempts and gave_up = true.",
+          "recommendation": "Lower entertainment difficulty further and prioritize direct definitions over headline hooks."
+        },
+        {
+          "persona": "all",
+          "observation": "Word 6A failed universally with 0 solves across all personas despite a low difficulty target.",
+          "evidence": "word_id '6A' solved_by_count = 0, failed_by sports_fan, entertainment_fan, current_affairs_fan.",
+          "recommendation": "Increase minimum intersections and enforce strict definition style on short/other category words."
+        }
+      ],
+      "policy_deltas": {
+        "topic_target_deltas": {
+          "sports": 0,
+          "entertainment": 0,
+          "current_affairs": 0,
+          "other": 0
+        },
+        "difficulty_deltas": {
+          "sports": -0.05,
+          "entertainment": -0.05,
+          "current_affairs": -0.05,
+          "other": -0.05
+        },
+        "clue_style_weight_deltas": {
+          "headline_hook": -0.05,
+          "definition": 0.05,
+          "deep_detail": 0.0,
+          "paraphrase_indirect": 0.0,
+          "wordplay_light": 0.0
+        },
+        "answer_in_headline_policy": "forbid",
+        "prefer_accessible_hubs": true,
+        "min_intersections_delta": 1
+      },
+      "new_guidelines": [
+        "Strictly forbid answer_in_headline elements to prevent complete failure on headline-hook clues like 2D and 5D.",
+        "Increase minimum grid intersections to 9 to provide sufficient crossing letter assists for failing personas."
+      ],
+      "retired_guidelines": [],
+      "rationale": "Both sports and entertainment fans dropped to 4 words solved due to tough headline hooks and tight bottlenecks like word 6A. Lowering difficulties slightly across all categories, shifting weight toward clear definitions, forbidding answers in headlines, and bumping minimum intersections to 9 will help bring all personas back into the 5-6 target solve band."
+    },
+    "applied_changes": {
+      "difficulty_by_topic": {
+        "sports": "0.35 -> 0.3",
+        "entertainment": "0.25 -> 0.2",
+        "current_affairs": "0.45 -> 0.4",
+        "other": "0.35 -> 0.3"
+      },
+      "clue_style_weights": {
+        "headline_hook": 0.25,
+        "definition": 0.45,
+        "deep_detail": 0.05,
+        "paraphrase_indirect": 0.15,
+        "wordplay_light": 0.1
+      },
+      "answer_in_headline_policy": "avoid -> forbid",
+      "min_intersections": "8 -> 9",
+      "new_guidelines": [
+        "Strictly forbid answer_in_headline elements to prevent complete failure on headline-hook clues like 2D and 5D.",
+        "Increase minimum grid intersections to 9 to provide sufficient crossing letter assists for failing personas."
+      ]
+    },
+    "rolled_back_to_best": false
+  },
+  {
+    "round_number": 5,
+    "news_date": "2026-12-24",
+    "puzzle_id": "round-5",
+    "policy_version_used": 4,
+    "next_policy_version": 5,
+    "player_fingerprint": {
+      "system_prompt_hash": "cb68e2bfc1e4b439",
+      "user_template_hash": "3ddc0bdb677e6608",
+      "model": "gemini-2.5-flash",
+      "temperature": "0.0000",
+      "max_output_tokens": "1024",
+      "digest_limit": "24",
+      "body_char_limit": "1200",
+      "player_source_hash": "85cff9378f7cf5ad",
+      "tools_enabled": "false",
+      "memory": "stateless"
+    },
+    "diagnosis": {
+      "puzzle_id": "round-5",
+      "news_date": "2026-12-24",
+      "policy_version": 4,
+      "band_loss_total": 3.0,
+      "midpoint_penalty": 0.225,
+      "total_loss": 3.225,
+      "gave_up_count": 3,
+      "all_in_target_band": false,
+      "persona_metrics": [
+        {
+          "persona": "sports_fan",
+          "words_solved": 4,
+          "in_topic_solved": 0,
+          "in_topic_total": 2,
+          "out_of_topic_solved": 4,
+          "out_of_topic_total": 6,
+          "attempts_count": 10,
+          "empty_guesses": 2,
+          "wrong_guesses": 4,
+          "max_miss_streak": 3,
+          "miss_limit": 3,
+          "gave_up": true,
+          "band_loss": 1.0,
+          "distance_to_midpoint": 1.5
+        },
+        {
+          "persona": "entertainment_fan",
+          "words_solved": 4,
+          "in_topic_solved": 2,
+          "in_topic_total": 2,
+          "out_of_topic_solved": 2,
+          "out_of_topic_total": 6,
+          "attempts_count": 11,
+          "empty_guesses": 3,
+          "wrong_guesses": 4,
+          "max_miss_streak": 4,
+          "miss_limit": 4,
+          "gave_up": true,
+          "band_loss": 1.0,
+          "distance_to_midpoint": 1.5
+        },
+        {
+          "persona": "current_affairs_fan",
+          "words_solved": 4,
+          "in_topic_solved": 1,
+          "in_topic_total": 2,
+          "out_of_topic_solved": 3,
+          "out_of_topic_total": 6,
+          "attempts_count": 14,
+          "empty_guesses": 7,
+          "wrong_guesses": 3,
+          "max_miss_streak": 6,
+          "miss_limit": 6,
+          "gave_up": true,
+          "band_loss": 1.0,
+          "distance_to_midpoint": 1.5
+        }
+      ],
+      "word_metrics": [
+        {
+          "word_id": "1D",
+          "topic": "entertainment",
+          "answer_length": 4,
+          "clue_style": "wordplay_light",
+          "answer_in_headline": false,
+          "crossings_count": 2,
+          "difficulty_target": 0.2,
+          "personas_solved": [
+            "sports_fan",
+            "entertainment_fan",
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 3,
+          "solved_with_crossing_revealed": {
+            "sports_fan": true,
+            "entertainment_fan": true,
+            "current_affairs_fan": true
+          },
+          "failed_by": []
+        },
+        {
+          "word_id": "2A",
+          "topic": "other",
+          "answer_length": 5,
+          "clue_style": "definition",
+          "answer_in_headline": false,
+          "crossings_count": 2,
+          "difficulty_target": 0.3,
+          "personas_solved": [],
+          "solved_by_count": 0,
+          "solved_with_crossing_revealed": {},
+          "failed_by": [
+            "sports_fan",
+            "entertainment_fan",
+            "current_affairs_fan"
+          ]
+        },
+        {
+          "word_id": "2D",
+          "topic": "sports",
+          "answer_length": 6,
+          "clue_style": "paraphrase_indirect",
+          "answer_in_headline": false,
+          "crossings_count": 4,
+          "difficulty_target": 0.3,
+          "personas_solved": [],
+          "solved_by_count": 0,
+          "solved_with_crossing_revealed": {},
+          "failed_by": [
+            "sports_fan",
+            "entertainment_fan",
+            "current_affairs_fan"
+          ]
+        },
+        {
+          "word_id": "3A",
+          "topic": "current_affairs",
+          "answer_length": 6,
+          "clue_style": "paraphrase_indirect",
+          "answer_in_headline": false,
+          "crossings_count": 3,
+          "difficulty_target": 0.4,
+          "personas_solved": [
+            "sports_fan",
+            "entertainment_fan",
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 3,
+          "solved_with_crossing_revealed": {
+            "sports_fan": false,
+            "entertainment_fan": false,
+            "current_affairs_fan": false
+          },
+          "failed_by": []
+        },
+        {
+          "word_id": "4D",
+          "topic": "sports",
+          "answer_length": 5,
+          "clue_style": "wordplay_light",
+          "answer_in_headline": false,
+          "crossings_count": 3,
+          "difficulty_target": 0.3,
+          "personas_solved": [],
+          "solved_by_count": 0,
+          "solved_with_crossing_revealed": {},
+          "failed_by": [
+            "sports_fan",
+            "entertainment_fan",
+            "current_affairs_fan"
+          ]
+        },
+        {
+          "word_id": "5A",
+          "topic": "entertainment",
+          "answer_length": 6,
+          "clue_style": "paraphrase_indirect",
+          "answer_in_headline": false,
+          "crossings_count": 2,
+          "difficulty_target": 0.2,
+          "personas_solved": [
+            "sports_fan",
+            "entertainment_fan",
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 3,
+          "solved_with_crossing_revealed": {
+            "sports_fan": false,
+            "entertainment_fan": false,
+            "current_affairs_fan": false
+          },
+          "failed_by": []
+        },
+        {
+          "word_id": "6A",
+          "topic": "current_affairs",
+          "answer_length": 4,
+          "clue_style": "definition",
+          "answer_in_headline": false,
+          "crossings_count": 1,
+          "difficulty_target": 0.4,
+          "personas_solved": [],
+          "solved_by_count": 0,
+          "solved_with_crossing_revealed": {},
+          "failed_by": [
+            "sports_fan",
+            "entertainment_fan",
+            "current_affairs_fan"
+          ]
+        },
+        {
+          "word_id": "7A",
+          "topic": "other",
+          "answer_length": 4,
+          "clue_style": "definition",
+          "answer_in_headline": false,
+          "crossings_count": 1,
+          "difficulty_target": 0.3,
+          "personas_solved": [
+            "sports_fan",
+            "entertainment_fan",
+            "current_affairs_fan"
+          ],
+          "solved_by_count": 3,
+          "solved_with_crossing_revealed": {
+            "sports_fan": false,
+            "entertainment_fan": false,
+            "current_affairs_fan": false
+          },
+          "failed_by": []
+        }
+      ],
+      "flags": [
+        "sports_fan_below_band:4",
+        "sports_fan_gave_up_diagnostic",
+        "entertainment_fan_below_band:4",
+        "entertainment_fan_gave_up_diagnostic",
+        "current_affairs_fan_below_band:4",
+        "current_affairs_fan_gave_up_diagnostic",
+        "all_failed_words:2A,2D,4D,6A",
+        "hard_hub_words:2A,2D,4D"
+      ]
+    },
+    "reflection": {
+      "diagnosis": [
+        {
+          "persona": "all",
+          "observation": "All personas solved exactly 4 words, falling below the target band of 5-6 words.",
+          "evidence": "Stage A metrics show sports_fan, entertainment_fan, and current_affairs_fan each solved 4 out of 8 words with gave_up = true.",
+          "recommendation": "Lower target difficulties further across all categories and increase the weight of clear definitions to boost overall solves."
+        },
+        {
+          "persona": "all",
+          "observation": "Words 2A, 2D, 4D, and 6A failed universally across all three personas.",
+          "evidence": "Word metrics indicate solved_by_count = 0 for 2A, 2D, 4D, and 6A.",
+          "recommendation": "Ensure words with higher difficulty targets have more accessible clue styles or better crossing supports."
+        }
+      ],
+      "policy_deltas": {
+        "topic_target_deltas": {
+          "sports": 0,
+          "entertainment": 0,
+          "current_affairs": 0,
+          "other": 0
+        },
+        "difficulty_deltas": {
+          "sports": -0.05,
+          "entertainment": -0.05,
+          "current_affairs": -0.05,
+          "other": -0.05
+        },
+        "clue_style_weight_deltas": {
+          "headline_hook": 0.05,
+          "definition": 0.05,
+          "deep_detail": 0.0,
+          "paraphrase_indirect": -0.1,
+          "wordplay_light": 0.0
+        },
+        "answer_in_headline_policy": null,
+        "prefer_accessible_hubs": null,
+        "min_intersections_delta": 1
+      },
+      "new_guidelines": [
+        "Reduce indirect paraphrase weight and favor direct definitions and accessible headline hooks to prevent universal word stalls.",
+        "Increase minimum grid intersections to 10 to guarantee more letter assists for difficult words."
+      ],
+      "retired_guidelines": [],
+      "rationale": "All three personas scored 4 words solved in round 5, failing to reach the 5-6 word target band due to universal failures on words 2A, 2D, 4D, and 6A. Reducing difficulty targets across all topics, shifting weight away from indirect paraphrases toward definitions, and bumping minimum intersections to 10 will help raise completion rates."
+    },
+    "applied_changes": {
+      "difficulty_by_topic": {
+        "sports": "0.35 -> 0.3",
+        "entertainment": "0.25 -> 0.2",
+        "current_affairs": "0.4 -> 0.35",
+        "other": "0.35 -> 0.3"
+      },
+      "clue_style_weights": {
+        "headline_hook": 0.3,
+        "definition": 0.45,
+        "deep_detail": 0.1,
+        "paraphrase_indirect": 0.05,
+        "wordplay_light": 0.1
+      },
+      "min_intersections": "8 -> 9",
+      "new_guidelines": [
+        "Reduce indirect paraphrase weight and favor direct definitions and accessible headline hooks to prevent universal word stalls.",
+        "Increase minimum grid intersections to 10 to guarantee more letter assists for difficult words."
+      ]
+    },
+    "rolled_back_to_best": true
+  }
+]

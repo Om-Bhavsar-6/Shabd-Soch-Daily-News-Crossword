@@ -1,0 +1,268 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#V#######",
+    "#A#RULLI#",
+    "#N##N##F#",
+    "VIRGINIA#",
+    "#L##B##N#",
+    "#L#TRAMS#",
+    "#A##O#A##",
+    "####W#C##",
+    "#####FEES"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "VANILLA",
+      "clue": "Bean note found in the scent profile of a premium liquid laundry detergent",
+      "topic": "other",
+      "source": {
+        "title": "Make laundry day less annoying with a few of our favorite upgrades, now on sale",
+        "url": "https://www.theguardian.com/thefilter-us/2026/dec/29/laundry-upgrades-sale-deal-dedcool",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "RULLI",
+      "clue": "Goalkeeper who stood in for Donnarumma for Manchester City against Everton",
+      "topic": "sports",
+      "source": {
+        "title": "Everton 0-0 Manchester City: Premier League – as it happened",
+        "url": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "UNIBROW",
+      "clue": "Distinctive facial feature sported by Anthony Davis as a much-hyped prodigy",
+      "topic": "sports",
+      "source": {
+        "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "IFANS",
+      "clue": "Rhys starring as Tony in the Parkinson's disease romantic comedy",
+      "topic": "entertainment",
+      "source": {
+        "title": "Onwards and Sideways review – Rhys Ifans and Laura Linney have a real spark in this Parkinson’s romcom",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/onwards-and-sideways-review-rhys-ifans-laura-linney-parkinsons-romcom",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "VIRGINIA",
+      "clue": "Eastern state where two tree-clearing individuals were tragically killed",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
+        "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "TRAMS",
+      "clue": "Metropolitan public transport vehicles included in the Victorian fare discount",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Myki loophole allows thousands of Victorians to lock in half-price travel for 2027",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/30/myki-loophole-allows-thousands-of-victorians-to-lock-in-half-price-travel-for-2027",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "answer": "MACE",
+      "clue": "Ceremonial object curated by ancient princess Ennigaldi-Nanna",
+      "topic": "entertainment",
+      "source": {
+        "title": "A book bound in human skin and a dog that convicted a killer: tell us about Australia’s strangest museum exhibits",
+        "url": "https://www.theguardian.com/culture/2026/dec/30/a-book-bound-in-human-skin-and-a-dog-that-convicted-a-killer-tell-us-about-australias-strangest-museum-exhibits",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "answer": "FEES",
+      "clue": "Student payments scooped up by large universities after recruitment cap changes",
+      "topic": "other",
+      "source": {
+        "title": "Labour must take action to save our universities | Letters",
+        "url": "https://www.theguardian.com/education/2026/dec/29/labour-must-take-action-to-save-our-universities",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "UNIBROW"
+        },
+        {
+          "word": "4D",
+          "guess": "IFANS"
+        },
+        {
+          "word": "2A",
+          "guess": "TRAVI"
+        },
+        {
+          "word": "6A",
+          "guess": "TRAMS"
+        },
+        {
+          "word": "8A",
+          "guess": "FEES"
+        },
+        {
+          "word": "7D",
+          "guess": "MACE"
+        },
+        {
+          "word": "5A",
+          "guess": "VIRGINIA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BROWBAR"
+        },
+        {
+          "word": "3D",
+          "guess": "UNIBROW"
+        },
+        {
+          "word": "2A",
+          "guess": "ORTEG"
+        },
+        {
+          "word": "4D",
+          "guess": "WAKE"
+        },
+        {
+          "word": "6A",
+          "guess": "TRAMS"
+        },
+        {
+          "word": "7D",
+          "guess": "MUSE"
+        },
+        {
+          "word": "8A",
+          "guess": "FEES"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "VIRGINIA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "TRAMS"
+        },
+        {
+          "word": "8A",
+          "guess": "GRANTS"
+        },
+        {
+          "word": "5A",
+          "guess": "VICTORIA"
+        },
+        {
+          "word": "2A",
+          "guess": "ORTEGA"
+        },
+        {
+          "word": "4D",
+          "guess": "RHYS"
+        },
+        {
+          "word": "3D",
+          "guess": "MONOBROW"
+        },
+        {
+          "word": "7D",
+          "guess": "MAPS"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 1
+    }
+  ]
+}

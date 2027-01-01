@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "command": "finalize",
+  "status": "fail",
+  "type": "architecture",
+  "quality": "showcase",
+  "specification": {
+    "path": "C:\\Users\\omkbh.OM.000\\Downloads\\Shabd-Soch\\.archify\\architecture-shabd-soch-20270101-231200\\candidate.json",
+    "sha256": "43b7fd9351b3505d96946c674f26db0bd07d9a98b29775c185c18d3e713e3644",
+    "bytes": 5180
+  },
+  "artifact": {
+    "path": "C:\\Users\\omkbh.OM.000\\Downloads\\Shabd-Soch\\.archify\\architecture-shabd-soch-20270101-231200\\shabd-soch.html",
+    "sha256": "fea295d4199d30a579e9f17f95f4b9d8e43039062fa7122450c132964451d383",
+    "bytes": 879786
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "fail"
+  },
+  "failedStage": "browser-check",
+  "diagnostics": [
+    {
+      "code": "viewer/browser-check-runtime",
+      "severity": "error",
+      "message": "browser-check could not complete its Chrome inspection.",
+      "subject": {
+        "artifact": "C:\\Users\\omkbh.OM.000\\Downloads\\Shabd-Soch\\.archify\\architecture-shabd-soch-20270101-231200\\shabd-soch.html"
+      },
+      "evidence": {
+        "reason": "Chrome navigation failed: net::ERR_FILE_NOT_FOUND"
+      },
+      "supportedFixes": [
+        "resolve the reported Chrome inspection error, then rerun browser-check"
+      ]
+    }
+  ],
+  "diagnosticSummary": {
+    "total": 1,
+    "shown": 1,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\Users\\omkbh.OM.000\\Downloads\\Shabd-Soch\\.archify\\architecture-shabd-soch-20270101-231200\\review-v350\\shabd-soch.finalize.json",
+    "summaryReceipt": "C:\\Users\\omkbh.OM.000\\Downloads\\Shabd-Soch\\.archify\\architecture-shabd-soch-20270101-231200\\review-v350\\shabd-soch.finalize-summary.json",
+    "browserCheckReceipt": "C:\\Users\\omkbh.OM.000\\Downloads\\Shabd-Soch\\.archify\\architecture-shabd-soch-20270101-231200\\review-v350\\shabd-soch.browser-check.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.5.0",
+    "availableVersion": "3.5.0",
+    "releaseNotes": null,
+    "checkedAt": "2027-01-01T17:47:14.210Z",
+    "source": "network",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 9235,
+  "browserCheck": {
+    "requested": true,
+    "ran": false
+  }
+}

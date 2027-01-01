@@ -1,0 +1,272 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-23",
+  "grid": [
+    "##R######",
+    "##U#E##H#",
+    "#ATKINSON",
+    "C#H#S##L#",
+    "O###E##R#",
+    "SHU#NIXON",
+    "M###K##Y#",
+    "O###O##D#",
+    "SORATA###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "RUTH",
+      "clue": "Chef Rogers of River Cafe fame",
+      "topic": "other",
+      "source": {
+        "title": "This year I’m letting go: Christmas will be made by others, and I will merely be another guest at the table | Virginia Trioli",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/24/christmas-events-letting-go-control-virginia-trioli-comment",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "EISENKOT",
+      "clue": "New Israeli prime minister addressed by senators",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Democratic senators call on Eisenkot to lift ban on medical evacuation for ill Palestinians",
+        "url": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "HOLROYD",
+      "clue": "Late witty biographer of literary icons",
+      "topic": "entertainment",
+      "source": {
+        "title": "Michael Holroyd, ‘wise and witty godfather of modern literary biography’, dies aged 91",
+        "url": "https://www.theguardian.com/books/2026/dec/23/michael-holroyd-literary-biography-dies-aged-91",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "ATKINSON",
+      "clue": "Gus in the England seam-bowling quartet",
+      "topic": "sports",
+      "source": {
+        "title": "Ollie Robinson says England are a stronger team without Stokes in bowling lineup",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/ollie-robinson-england-stronger-team-without-ben-stokes-cricket",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "COSMOS",
+      "clue": "New York club pausing operations",
+      "topic": "sports",
+      "source": {
+        "title": "New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
+        "url": "https://www.theguardian.com/football/2026/dec/23/new-york-cosmos-usl-cease-operations",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "SHU",
+      "clue": "Reviewer Les who tested cubes",
+      "topic": "other",
+      "source": {
+        "title": "Our favorite affordable packing cubes just got even cheaper",
+        "url": "https://www.theguardian.com/thefilter-us/2026/dec/23/worth-it-packing-cubes-travel-deals-sales",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "NIXON",
+      "clue": "President supported by Clint in 1972",
+      "topic": "entertainment",
+      "source": {
+        "title": "Most people thought Clint Eastwood was a Republican. The truth was complicated | David Smith",
+        "url": "https://www.theguardian.com/global/2026/dec/23/clint-eastwood-politics",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "SORATA",
+      "clue": "Bolivian town near the trapped miners",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+        "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "ATKINSON"
+        },
+        {
+          "word": "6A",
+          "guess": "LES"
+        },
+        {
+          "word": "3D",
+          "guess": "HOLROYD"
+        },
+        {
+          "word": "7A",
+          "guess": "NIXON"
+        },
+        {
+          "word": "1D",
+          "guess": "RUTH"
+        },
+        {
+          "word": "8A",
+          "guess": "ORURO"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "BENNETTS"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "COSMOS"
+        },
+        {
+          "word": "7A",
+          "guess": "NIXON"
+        },
+        {
+          "word": "6A",
+          "guess": "SEC"
+        },
+        {
+          "word": "1D",
+          "guess": "RUTH"
+        },
+        {
+          "word": "4A",
+          "guess": "ATKINSON"
+        },
+        {
+          "word": "8A",
+          "guess": "SANFEL"
+        },
+        {
+          "word": "3D",
+          "guess": "JOHNSON"
+        },
+        {
+          "word": "2D",
+          "guess": "BENNETT"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "LES"
+        },
+        {
+          "word": "4A",
+          "guess": "ATKINSON"
+        },
+        {
+          "word": "1D",
+          "guess": "RUTH"
+        },
+        {
+          "word": "2D",
+          "guess": "EISENKOT"
+        },
+        {
+          "word": "3D",
+          "guess": "HOLROYD"
+        },
+        {
+          "word": "7A",
+          "guess": "NIXON"
+        },
+        {
+          "word": "8A",
+          "guess": "SORATA"
+        },
+        {
+          "word": "5D",
+          "guess": "GENIUS"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "COP"
+        },
+        {
+          "word": "6A",
+          "guess": "MCN"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 6
+    }
+  ]
+}

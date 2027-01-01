@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-20",
+  "grid": [
+    "#THAMES##",
+    "######C##",
+    "##CARTOON",
+    "B#####T#U",
+    "O#TODDLER",
+    "R###A#A#S",
+    "DINER#N#E",
+    "E###T#D##",
+    "R###S####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "THAMES",
+      "clue": "River crossed in a famous walk stunt by a magic performer",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dynamo vs Houdini review – these magic tricks are so implausible that they’re just annoying",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/dynamo-vs-houdini-review-steven-frayne",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "SCOTLAND",
+      "clue": "Country featuring a massive rewilding reserve funded by a landmark land gift",
+      "topic": "other",
+      "source": {
+        "title": "Corrections and clarifications",
+        "url": "https://www.theguardian.com/news/2026/dec/20/corrections-and-clarifications",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "CARTOON",
+      "clue": "Animated illustration style invoking a scary reaper figure",
+      "topic": "sports",
+      "source": {
+        "title": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
+        "url": "https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "NURSE",
+      "clue": "Profession of the mother of painter Mick Rooney",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mick Rooney obituary",
+        "url": "https://www.theguardian.com/artanddesign/2026/dec/20/mick-rooney-obituary",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "BORDER",
+      "clue": "International dividing line shared by the Great Lakes",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "TODDLER",
+      "clue": "Young missing child smiling in his superhero costume",
+      "topic": "current_affairs",
+      "source": {
+        "title": "William Tyrrell inquest: coroner delivers open finding over three-year-old’s 2014 disappearance",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "DARTS",
+      "clue": "Championship sport where young players are making waves",
+      "topic": "sports",
+      "source": {
+        "title": "Beau Greaves produces electric comeback to steal Luke Littler’s thunder",
+        "url": "https://www.theguardian.com/sport/2026/dec/20/beau-greaves-gabriel-clemens-luke-littler-pdc-world-championship-darts",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "DINER",
+      "clue": "Historic Route 66 eatery that gained landmark status",
+      "topic": "other",
+      "source": {
+        "title": "Corrections and clarifications",
+        "url": "https://www.theguardian.com/news/2026/dec/20/corrections-and-clarifications",
+        "published_date": "2026-12-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": "GOTHIC"
+        },
+        {
+          "word": "1A",
+          "guess": "THAMES"
+        },
+        {
+          "word": "8A",
+          "guess": "MOTEL"
+        },
+        {
+          "word": "7D",
+          "guess": "DARTS"
+        },
+        {
+          "word": "2D",
+          "guess": "SCOTLAND"
+        },
+        {
+          "word": "5D",
+          "guess": "DETROIT"
+        },
+        {
+          "word": "8A",
+          "guess": "BAGEL"
+        },
+        {
+          "word": "4D",
+          "guess": "ACTOR"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "TYRRELL"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "HURON"
+        },
+        {
+          "word": "8A",
+          "guess": "UROL"
+        },
+        {
+          "word": "1A",
+          "guess": "THAMES"
+        },
+        {
+          "word": "2D",
+          "guess": "SCOTLAND"
+        },
+        {
+          "word": "3A",
+          "guess": "CARTOON"
+        },
+        {
+          "word": "4D",
+          "guess": "NURSE"
+        },
+        {
+          "word": "6A",
+          "guess": "TAYLOR"
+        },
+        {
+          "word": "6A",
+          "guess": "SKYLARK"
+        },
+        {
+          "word": "7D",
+          "guess": "RUGBY"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    }
+  ]
+}

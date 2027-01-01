@@ -1,0 +1,43 @@
+{
+  "version": 4,
+  "parent_version": 3,
+  "topic_targets": {
+    "sports": 2,
+    "entertainment": 2,
+    "current_affairs": 2,
+    "other": 2
+  },
+  "difficulty_by_topic": {
+    "sports": 0.3,
+    "entertainment": 0.2,
+    "current_affairs": 0.4,
+    "other": 0.3
+  },
+  "clue_style_weights": {
+    "headline_hook": 0.25,
+    "definition": 0.45,
+    "deep_detail": 0.05,
+    "paraphrase_indirect": 0.15,
+    "wordplay_light": 0.1
+  },
+  "answer_in_headline_policy": "forbid",
+  "grid_prefs": {
+    "min_intersections": 9,
+    "prefer_accessible_hubs": true,
+    "min_word_len": 3,
+    "max_word_len": 8,
+    "w_connectivity": 1.0,
+    "w_accessibility": 0.5,
+    "w_topic_balance": 2.0,
+    "w_difficulty_penalty": 0.5
+  },
+  "learned_guidelines": [
+    "Ensure entertainment and sports target words use more accessible entry points to prevent zero-solve bottlenecks.",
+    "Avoid answer_in_headline traps that lead to complete failure across all personas.",
+    "Increase grid intersection minimums to provide more crossing letter assists for difficult clues.",
+    "Eliminate deep detail clue styles for low-difficulty targets to prevent zero-solve universal bottlenecks like word 6A.",
+    "Strictly forbid answer_in_headline elements to prevent complete failure on headline-hook clues like 2D and 5D.",
+    "Increase minimum grid intersections to 9 to provide sufficient crossing letter assists for failing personas."
+  ],
+  "notes": "Both sports and entertainment fans dropped to 4 words solved due to tough headline hooks and tight bottlenecks like word 6A. Lowering difficulties slightly across all categories, shifting weight toward clear definitions, forbidding answers in headlines, and bumping minimum intersections to 9 will he"
+}
