@@ -94,6 +94,7 @@ python -m http.server 8765 --directory web
 ## Role of APIverve
 
 `shabd_soch/apiverve.py` integrates `GET https://api.apiverve.com/v1/crossword` strictly as a **companion/practice puzzle feed** for the web UI (`Classic: Animals`, `15×15`, 20 clues). It is **never** used for `rounds/` or `final-1..3.json` because live testing confirmed it has no custom word list input, no `9×9`/8-word guarantee, and no daily-news provenance.
+<img width="1424" height="897" alt="image" src="https://github.com/user-attachments/assets/25bdfb0d-4df8-4824-921a-21ee7f28bb18" />
 
 ## License
 
